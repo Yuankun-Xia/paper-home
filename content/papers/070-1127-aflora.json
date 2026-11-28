@@ -1,0 +1,42 @@
+{
+  "id": "1127-aflora",
+  "articleNo": "1127",
+  "articleDate": "2026-11-27",
+  "order": 70,
+  "title": "AFLoRA：设备能力不一样，联邦微调的 LoRA 秩怎么分？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "AFLoRA: Adaptive LoRA for Resource-Efficient Federated Fine-Tuning of Large Language Models",
+  "authors": "Yajie Zhou",
+  "cover": "assets/cover-1127-aflora.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource",
+    "lora"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化",
+    "LoRA"
+  ],
+  "keywords": [
+    "AFLoRA",
+    "联邦微调",
+    "资源优化",
+    "LoRA"
+  ],
+  "summary": "如果秩定得太大，弱设备训练慢、上传慢；如果全部按最弱设备配置，强设备又可能得不到充分利用。更麻烦的是，不同设备训练出的适配器大小不同，服务器该怎么合并？",
+  "problem": "联邦微调里，我们希望多台设备各用自己的数据训练，再把学到的东西汇总起来。LoRA 让每台设备只需要训练一小部分参数，但问题并没有结束：设备内存、网络和本地数据都不同，统一设置同一个秩，真的合适吗？",
+  "method": "AFLoRA 的回答是：让每个客户端根据资源和训练状态调整秩，再通过服务端和客户端分工以及秩感知聚合，把异构更新组合起来。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Yajie Zhou 等，AFLoRA: Adaptive LoRA for Resource-Efficient Federated Fine-Tuning of Large Language Models，IEEE Transactions on Mobile Computing，2026。论文",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3732331"
+    }
+  ]
+}

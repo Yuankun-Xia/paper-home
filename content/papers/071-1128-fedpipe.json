@@ -1,0 +1,42 @@
+{
+  "id": "1128-fedpipe",
+  "articleNo": "1128",
+  "articleDate": "2026-11-28",
+  "order": 71,
+  "title": "FedPipe：联邦微调大模型，哪些权重要训练？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models",
+  "authors": "Zihan Fang",
+  "cover": "assets/cover-1128-fedpipe.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource",
+    "lora"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化",
+    "LoRA"
+  ],
+  "keywords": [
+    "FedPipe",
+    "联邦微调",
+    "资源优化",
+    "LoRA"
+  ],
+  "summary": "FedPipe 提供的思路是：先识别对训练重要的权重，再结合各服务器资源配置适配器，并考虑量化与聚合。",
+  "problem": "当多台边缘服务器一起微调大模型，加入 LoRA 是一种常见选择。但 LoRA 应该放在哪些权重上？每台服务器应该使用多大的秩和批大小？如果 GPU 显存不同，同一套配置可能让一部分设备很快完成，另一部分设备却迟迟跟不上。",
+  "method": "图：论文 Fig. 8，FedPipe 的服务端与异构边缘服务器流程。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Zihan Fang 等，Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models，IEEE Transactions on Mobile Computing，2026 卷期。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://hub.hku.hk/handle/10722/378443"
+    }
+  ]
+}

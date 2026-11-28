@@ -2127,6 +2127,765 @@ const papers = [
         "url": "https://doi.org/10.1109/TMC.2026.3725213"
       }
     ]
+  },
+  {
+    "id": "1109-defrag",
+    "articleNo": "1109",
+    "articleDate": "2026-11-09",
+    "order": 53,
+    "title": "DEFRAG：单个小模型知识不够，多台边缘设备能一起回答吗？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG",
+    "authors": "Jiaxing Li",
+    "cover": "assets/cover-1109-defrag.jpg",
+    "topics": [
+      "edge-inference",
+      "resource",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "keywords": [
+      "DEFRAG",
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "summary": "检索增强生成，也就是 RAG，提供了一条思路：先找到相关资料，再把资料和问题一起交给模型回答。 可如果知识分别存放在不同设备上，每台设备又只有有限存储和不同算力，系统该去哪检索、让谁生成？",
+    "problem": "在手机或边缘网关上运行小模型，能把一部分计算留在本地，但小模型参数有限，对专业问题和新知识的覆盖也可能不足。把问题全部发给云端大模型可以提高能力，却会带来网络依赖和服务成本。",
+    "method": "DEFRAG 将多台边缘设备组织起来，共享知识并提供模型服务；它同时考虑检索内容、生成模型和资源开销，尝试在回答质量与成本之间作选择。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Jiaxing Li et al., “From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG,” IEEE Transactions on Mobile Computing, 2026.",
+    "links": []
+  },
+  {
+    "id": "1110-sail",
+    "articleNo": "1110",
+    "articleDate": "2026-11-10",
+    "order": 54,
+    "title": "SAIL：大模型开头、小模型续写，端云协同能只交接一次吗？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiSys",
+    "venueGroup": "MobiSys",
+    "paperYear": "2026",
+    "paperName": "SAIL: Redesigning Collaborative Language Inference with a Single Server-to-Mobile Handoff",
+    "authors": "Gibum Park",
+    "cover": "assets/cover-1110-sail.jpg",
+    "topics": [
+      "edge-inference",
+      "resource",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "keywords": [
+      "SAIL",
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "summary": "已有端云协作方式可以让设备与服务器共同生成，但如果在生成过程中反复交换数据、等待对方确认，网络延迟就会不断累积。",
+    "problem": "手机本地的小模型响应快，但遇到复杂推理问题时，回答质量可能不够；服务器上的大模型通常更强，却需要等待网络和远端计算。能不能让两个模型分工，既保留一部分大模型能力，又减少交互等待？",
+    "method": "SAIL 提出另一种分工：服务器大模型先生成一段开头，再把这段前缀交给设备上的小模型，由小模型继续完成后续内容。 作者围绕什么时候交接、等待期间设备做什么、网络变化时怎样调整，设计了一套协作机制。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Gibum Park et al., “SAIL: Redesigning Collaborative Language Inference with a Single Server-to-Mobile Handoff,” MobiSys, 2026.",
+    "links": []
+  },
+  {
+    "id": "1111-e2llm",
+    "articleNo": "1111",
+    "articleDate": "2026-11-11",
+    "order": 55,
+    "title": "E²LLM：多台边缘设备一起写答案，怎样分工才更快？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "E²LLM: Structure-Guided Efficient Inference for LLMs in Distributed Edge-IoT Environments",
+    "authors": "Xingyu Feng",
+    "cover": "assets/cover-1111-e2llm.jpg",
+    "topics": [
+      "edge-inference",
+      "resource",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "keywords": [
+      "E2LLM",
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "summary": "如果让手机、树莓派或边缘网关独自回答复杂问题，它可能需要很长时间处理输入，再逐个生成输出。只把输入交给一台边缘服务器，又可能无法充分利用周围设备的算力。",
+    "problem": "上次介绍的 CoSEI 把模型内部的算子切开，分给多台设备协同执行。这次换一种思路：不把同一个模型的每一步计算拆给大家，而是先把回答拆成几个部分，让多台设备分别生成。",
+    "method": "E²LLM 的做法是：先由边缘端的大模型规划回答结构，再为各部分准备上下文，让多台设备上的小模型并行生成，最后把结果合起来。这里真正要解决的不只是“把任务分出去”，还包括回答能不能拆、不同模型的缓存能不能接上，以及传输开销会不会抵消并行收益。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Xingyu Feng et al., “E²LLM: Structure-Guided Efficient Inference for LLMs in Distributed Edge-IoT Environments,” IEEE Transactions on Mobile Computing, 2026.",
+    "links": []
+  },
+  {
+    "id": "1112-ll-ceiot",
+    "articleNo": "1112",
+    "articleDate": "2026-11-12",
+    "order": 56,
+    "title": "LL-CEIoT：请求越来越多，云和边缘设备怎样分工运行大模型？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "LL-CEIoT: Lightweight LLM-based Collaborative Cloud-Edge Computing for Internet of Things",
+    "authors": "Md Monjurul Karim",
+    "cover": "assets/cover-1112-ll-ceiot.jpg",
+    "topics": [
+      "edge-inference",
+      "resource",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "keywords": [
+      "LL-CEIoT",
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "summary": "问题不仅是“用云还是用边缘”。多个请求同时到达时，系统还要决定哪些请求先处理、能否合批、模型用多低的精度，以及设备装不下时怎样放置模型层。",
+    "problem": "智能家居、传感器、语音助手不断产生请求。如果全部交给云端大模型处理，网络等待和服务器负载可能很高；如果都放在附近的边缘设备上，又可能遇到内存不足和任务排队。",
+    "method": "LL-CEIoT 将这些选择放在一个云边协同框架中：先根据设备状态和任务属性确定路由与量化配置，再安排任务批次和模型层部署，尝试平衡响应时间、通信和能耗。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Md Monjurul Karim et al., “LL-CEIoT: Lightweight LLM-based Collaborative Cloud-Edge Computing for Internet of Things,” IEEE Transactions on Mobile Computing, 2026, 录用稿。论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1109/TMC.2026.3737299"
+      }
+    ]
+  },
+  {
+    "id": "1113-leanstream",
+    "articleNo": "1113",
+    "articleDate": "2026-11-13",
+    "order": 57,
+    "title": "LeanStream：内存装不下大模型，怎样边读取边推理？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiCom",
+    "venueGroup": "MobiCom",
+    "paperYear": "2026",
+    "paperName": "LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference",
+    "authors": "Renyuan Liu",
+    "cover": "assets/cover-1113-leanstream.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "LeanStream",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "能否提前预测下一步需要哪些权重，一边计算一边读取？预测太早，掌握的信息不充分，可能读错；等计算完全结束再预测，结果虽然更及时，读取又很难和当前计算重叠。",
+    "problem": "手机或边缘设备运行大模型时，内存装不下全部权重，一个直接办法是把部分权重放到闪存或 SSD，需要时再读取。可是存储读取远慢于内存：如果每算一层都停下来等数据，设备的计算能力也会被浪费。",
+    "method": "LeanStream 的想法是：不把预测当成一次性决定，而是在计算进行时不断利用部分结果修正读取和执行优先级。 它同时调整设备间协调方式、缓存和预测器，让这个过程尽可能轻量。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Renyuan Liu et al., “LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference,” MobiCom, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3795866.3844470"
+      }
+    ]
+  },
+  {
+    "id": "1114-slimcaching",
+    "articleNo": "1114",
+    "articleDate": "2026-11-14",
+    "order": 58,
+    "title": "SlimCaching：多台边缘设备放不下所有专家，MoE 怎样协同推理？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "SlimCaching: Edge Caching of Mixture-of-Experts for Distributed Inference",
+    "authors": "Qian Chen",
+    "cover": "assets/cover-1114-slimcaching.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "SlimCaching",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "前面介绍的 CFMoE 关注单台边缘设备怎样管理专家。这次讨论另一种设置：多台边缘服务器和云端共同保存专家，用户请求到来时去合适的位置调用。",
+    "problem": "MoE 大模型拥有许多“专家”，生成一个 token 时通常只调用其中少数几个。但即使每次只用一小部分，设备仍然需要能够找到这些可能被选中的专家；专家总量大时，单台设备的存储很快就会不够。",
+    "method": "SlimCaching 提出的问题是：边缘服务器的缓存有限，究竟应该分别保存哪些专家，才能减少多用户生成过程中的平均延迟？",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Qian Chen et al., “SlimCaching: Edge Caching of Mixture-of-Experts for Distributed Inference,” IEEE Transactions on Mobile Computing, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1109/TMC.2026.3664415"
+      }
+    ]
+  },
+  {
+    "id": "1115-vlmcache",
+    "articleNo": "1115",
+    "articleDate": "2026-11-15",
+    "order": 59,
+    "title": "VLMCache：手机连续看相似画面，能不能不用每次都重新理解？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiSys",
+    "venueGroup": "MobiSys",
+    "paperYear": "2026",
+    "paperName": "VLMCache: Efficient On-Device Vision-Language Model Inference",
+    "authors": "Yinyuan Zhang",
+    "cover": "assets/cover-1115-vlmcache.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "VLMCache",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "如果每次都把整张图重新送入视觉语言模型，设备可能反复计算同一片背景。直接缓存整张图又不够灵活：只要画面局部变了，就可能无法复用。",
+    "problem": "手机视觉助手观察屏幕、摄像头分析连续画面时，相邻两次输入往往有很多相似之处：背景没有变化，变化的只是一个按钮或走过画面的人。",
+    "method": "VLMCache 的思路是：把稳定的背景和变化的前景拆开，对背景保留可复用的计算结果，只对变化区域重新计算。 但前景和背景分开后，模型也会失去一些原本存在的空间关系，论文还需要解决如何把这些信息接回来。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Yinyuan Zhang et al., “VLMCache: Efficient On-Device Vision-Language Model Inference,” MobiSys, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3745756.3809243"
+      }
+    ]
+  },
+  {
+    "id": "1116-mzcache",
+    "articleNo": "1116",
+    "articleDate": "2026-11-16",
+    "order": 60,
+    "title": "mzCache：切换几个手机应用后，端侧大模型为什么要重新等？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiCom",
+    "venueGroup": "MobiCom",
+    "paperYear": "2026",
+    "paperName": "mzCache: On-Device LLM Memory Management under Multitasking",
+    "authors": "Hongseung Yu",
+    "cover": "assets/cover-1116-mzcache.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "mzCache",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "原因可能是其他应用挤占了内存：模型权重和对话的 KV 缓存被释放或换出，回来时需要从存储读取、解压或重新计算。mzCache 针对这个真实的多任务场景，研究怎样根据内存压力逐步释放，并在下一次请求到来时尽快恢复。",
+    "problem": "你在手机上和本地大模型聊天，中途切去拍照、看视频，过一会儿再回来。模型明明已经加载过，为什么再次提问时还要等很久？",
+    "method": "本地推理不仅需要模型权重，还要保存历史对话形成的 KV 缓存，以避免反复处理全部上下文。对话越长，缓存通常越大。手机还要同时运行其他应用，内存不足时，系统会回收模型数据，甚至结束进程。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Hongseung Yu et al., “mzCache: On-Device LLM Memory Management under Multitasking,” MobiCom, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3795866.3844495"
+      }
+    ]
+  },
+  {
+    "id": "1117-dybap",
+    "articleNo": "1117",
+    "articleDate": "2026-11-17",
+    "order": 61,
+    "title": "DyBAP：多个用户同时请求，多台边缘设备怎样分配大模型？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "Joint Optimization of Dynamic Batching and Adaptive Partitioning for Distributed LLMs Inference in Mobile Edge Computing",
+    "authors": "Tong Zheng",
+    "cover": "assets/cover-1117-dybap.jpg",
+    "topics": [
+      "edge-inference",
+      "resource",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "keywords": [
+      "DyBAP",
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "summary": "DyBAP 把问题拆成两个相互关联的决定：同一模型块的请求要不要合成一批，以及下一个模型块交给哪台设备执行。 论文在端、边、云协同场景中研究这两个选择怎样影响等待和资源使用。",
+    "problem": "一台设备跑不动大模型，可以把计算分给其他节点。但当多个用户同时发送请求，设备状态和网络也在变化时，固定切分方案可能很快变得不合适。",
+    "method": "把模型按层或 Transformer 块分配给不同节点，可以缓解单节点资源不足。但上一块算完要传给下一块，较慢的节点和通信都可能让其他节点等待。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Tong Zheng et al., “Joint Optimization of Dynamic Batching and Adaptive Partitioning for Distributed LLMs Inference in Mobile Edge Computing,” IEEE Transactions on Mobile Computing, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1109/TMC.2026.3650838"
+      }
+    ]
+  },
+  {
+    "id": "1118-sereno",
+    "articleNo": "1118",
+    "articleDate": "2026-11-18",
+    "order": 62,
+    "title": "Sereno：手机后台运行大模型，怎样不让前台应用卡顿？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "OSDI",
+    "venueGroup": "OSDI",
+    "paperYear": "2026",
+    "paperName": "Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno",
+    "authors": "Tong Xin",
+    "cover": "assets/cover-1118-sereno.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "Sereno",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "Sereno 发现，在论文测试的手机中，一个关键原因是后台推理和前台应用共同使用有限的内存带宽。作者尝试让推理系统根据竞争情况主动调整执行：既为前台留出空间，也尽量保持后台生成进度。",
+    "problem": "手机在后台运行大模型时，用户可能还在刷消息、看视频或玩游戏。即使大模型不显示在屏幕上，前台应用仍可能突然卡顿。",
+    "method": "手机 CPU、GPU 和 NPU 虽然分工不同，但可能共享同一物理内存。大模型生成 token 时需要不断读取权重，前台绘制界面、处理视频或游戏也需要访问内存。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Tong Xin et al., “Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno,” OSDI, 2026. 论文",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://www.usenix.org/conference/osdi26/presentation/xin"
+      }
+    ]
+  },
+  {
+    "id": "1119-crisp",
+    "articleNo": "1119",
+    "articleDate": "2026-11-19",
+    "order": 63,
+    "title": "CRISP：MoE 专家太多，边缘设备怎样少搬一点、算快一点？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiCom",
+    "venueGroup": "MobiCom",
+    "paperYear": "2026",
+    "paperName": "CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers",
+    "authors": "Congwei Zhang",
+    "cover": "assets/cover-1119-crisp.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "CRISP",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "能不能少加载一点专家权重？统一裁剪所有专家虽然直接，却可能损失常用组合的能力；简单跳过一个专家，也可能跳过了更重要的那个。",
+    "problem": "MoE 模型每次只激活少量专家，但专家总数仍然很大。当显存装不下所有专家时，系统需要在运行时把它们从内存搬到 GPU；专家计算可能还没花多久，数据搬运已经让设备等了很久。",
+    "method": "CRISP 根据专家组合出现的频率和组合内部的不同作用，决定每个专家使用多大计算宽度，再安排权重加载和计算重叠。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Congwei Zhang et al., “CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers,” MobiCom, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3795866.3844472"
+      }
+    ]
+  },
+  {
+    "id": "1120-kvswap",
+    "articleNo": "1120",
+    "articleDate": "2026-11-20",
+    "order": 64,
+    "title": "KVSwap：对话越来越长，边缘设备内存装不下 KV 缓存怎么办？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiSys",
+    "venueGroup": "MobiSys",
+    "paperYear": "2026",
+    "paperName": "KVSwap: Disk-aware KV Cache Offloading for Long-Context On-device Inference",
+    "authors": "Huawei Zhang",
+    "cover": "assets/cover-1120-kvswap.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "KVSwap",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "服务器常把 KV 从 GPU 显存移到 CPU 内存，但许多移动和嵌入式设备的 CPU、GPU 共享物理内存，换个处理器未必能真正腾出系统内存。KVSwap 将完整缓存放到存储设备，再预测每一步真正需要读取哪些部分。",
+    "problem": "让模型读一份长文档或持续处理历史对话，除了模型权重，设备还要保存越来越大的 KV 缓存。模型本身能够放进内存，不代表长上下文也一定放得下。",
+    "method": "自回归生成时，KV 缓存保存历史 token 的注意力键和值，避免每一步重新计算全部历史。上下文和批次增长后，缓存空间也随之增长。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Huawei Zhang et al., “KVSwap: Disk-aware KV Cache Offloading for Long-Context On-device Inference,” MobiSys, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3745756.3809234"
+      }
+    ]
+  },
+  {
+    "id": "1122-hsplitlora",
+    "articleNo": "1122",
+    "articleDate": "2026-11-22",
+    "order": 65,
+    "title": "HSplitLoRA：设备跑不动大模型？把模型切开，再按能力分配 LoRA",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models",
+    "authors": "Zheng Lin",
+    "cover": "assets/cover-1122-hsplitlora.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource",
+      "collaboration",
+      "lora"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化",
+      "多设备协同",
+      "LoRA"
+    ],
+    "keywords": [
+      "HSplitLoRA",
+      "联邦微调",
+      "资源优化",
+      "多设备协同",
+      "LoRA"
+    ],
+    "summary": "当设备性能差距很大时，统一的 LoRA 秩和模型切分位置可能让弱设备无法按时完成训练；允许设备使用不同秩以后，服务器又不能简单地对不同形状的矩阵直接求平均。",
+    "problem": "联邦微调不要求大家把原始数据交给服务器，却仍有一道门槛：设备得先有能力参与训练。 LoRA 减少了需要更新的参数，但前向、反向计算和模型中间状态仍会占用资源。",
+    "method": "HSplitLoRA 把这两个问题连在一起解决：先识别哪些权重值得训练，再按设备资源调整 LoRA 秩和切分位置，最后用拼接方式聚合异构适配器。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Zheng Lin 等，HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models，IEEE TMC，2026。",
+    "links": []
+  },
+  {
+    "id": "1123-fedtunefm",
+    "articleNo": "1123",
+    "articleDate": "2026-11-23",
+    "order": 66,
+    "title": "FedTuneFM：边缘设备训不动基础模型？先压缩，再把知识对齐",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "FedTuneFM: Federated Fine-Tuning of Foundation Models for Mobile Edge Computing via Adaptive Compression and Attention Alignment",
+    "authors": "Yalan Jiang, Bin Song",
+    "cover": "assets/cover-1123-fedtunefm.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "FedTuneFM",
+      "联邦微调",
+      "资源优化"
+    ],
+    "summary": "但子模型删掉了部分结构，训练时看到的内部表示不再与原模型一致；不同设备压缩程度不同，彼此的更新也未必能直接对齐。压得越狠，节省的计算可能越多，更新偏差也可能越大。",
+    "problem": "一个基础模型太大，不能让每台边缘设备都完整微调。一个自然想法是：服务器把它压缩成子模型，设备只训练较小的版本，再把更新交回来。",
+    "method": "FedTuneFM 的回答是：在层间和层内压缩模型，动态选择值得更新的参数块，再通过多层次注意力对齐减轻压缩造成的不一致。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Yalan Jiang, Bin Song，FedTuneFM: Federated Fine-Tuning of Foundation Models for Mobile Edge Computing via Adaptive Compression and Attention Alignment，IEEE TMC，2026。论文",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3720660"
+      }
+    ]
+  },
+  {
+    "id": "1124-fedfstq",
+    "articleNo": "1124",
+    "articleDate": "2026-11-24",
+    "order": 67,
+    "title": "Fed-FSTQ：联邦微调只传 LoRA 还太慢？让重要信息用更高精度",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "Fed-FSTQ: Fisher-Guided Token Quantization for Communication-Efficient Federated Fine-Tuning of LLMs on Edge Devices",
+    "authors": "Changyu Li",
+    "cover": "assets/cover-1124-fedfstq.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource",
+      "lora"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化",
+      "LoRA"
+    ],
+    "keywords": [
+      "FedFSTQ",
+      "联邦微调",
+      "资源优化",
+      "LoRA"
+    ],
+    "summary": "继续压缩更新似乎很直接：所有参数统一量化，或者只保留幅值最大的更新。但训练数据里的信息并不等价，某些少见的否定词、领域术语虽然出现得少，却可能对损失影响很大。怎样减少上行数据，又尽量保住重要信息？",
+    "problem": "LoRA 让联邦微调不必上传完整大模型，但训练要进行很多轮，设备之间的网络速度也不一样。对同步训练来说，慢设备上传得太久，一整轮都要等。",
+    "method": "Fed-FSTQ 从训练时的 token 敏感度入手，把它传递到适配器参数，再决定哪些坐标保留、各用多少位上传。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Changyu Li 等，Fed-FSTQ: Fisher-Guided Token Quantization for Communication-Efficient Federated Fine-Tuning of LLMs on Edge Devices，IEEE TMC，2026。论文｜预印本",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3711494"
+      },
+      {
+        "label": "预印本",
+        "url": "https://arxiv.org/abs/2604.25421"
+      }
+    ]
+  },
+  {
+    "id": "1125-fedsept",
+    "articleNo": "1125",
+    "articleDate": "2026-11-25",
+    "order": 68,
+    "title": "FedSEPT：设备数据不同，还要保护隐私，联邦提示微调怎么做？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ACM MM",
+    "venueGroup": "ACM MM",
+    "paperYear": "2026",
+    "paperName": "Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach",
+    "authors": "Yuhua Wang",
+    "cover": "assets/cover-1125-fedsept.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "FedSEPT",
+      "联邦微调",
+      "资源优化"
+    ],
+    "summary": "一个共享提示可以跨设备传播知识，却可能把不同设备的特点过度平均；换成多个提示专家能表达更多差异，通信空间和差分隐私噪声又会随之成为负担。",
+    "problem": "假设多家机构想共同适配一个视觉语言模型：有的图片更像花卉，有的主要是宠物，彼此又不愿上传原始数据。联邦提示微调允许各方只调整少量提示参数，但参数少不代表更新一定不泄露信息。",
+    "method": "FedSEPT 的办法是：把每个专家拆成低秩共享部分和本地私有残差，只保护并聚合共享因子，再按样本选择如何融合专家。 本文研究的是 CLIP 类视觉语言模型的联邦提示调优，不是直接微调聊天大模型。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Yuhua Wang 等，Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach，ACM MM，2026。论文｜代码",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://arxiv.org/abs/2607.21417"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/yuCoryx/FedSEPT"
+      }
+    ]
+  },
+  {
+    "id": "1126-pfedmsf",
+    "articleNo": "1126",
+    "articleDate": "2026-11-26",
+    "order": 69,
+    "title": "pFedMSF：联邦微调视觉语言模型，哪些参数该共享，哪些该留在本地？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ACM MM",
+    "venueGroup": "ACM MM",
+    "paperYear": "2026",
+    "paperName": "Federated Parameter-Efficient Selective Fine-Tuning for Vision-Language Models via Global-Local Masking",
+    "authors": "Wentao Gu",
+    "cover": "assets/cover-1126-pfedmsf.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "pFedMSF",
+      "联邦微调",
+      "资源优化"
+    ],
+    "summary": "pFedMSF 提出一个更细的问题：能否直接从模型参数中选出三类位置——共享更新、本地更新和暂时冻结？ 它利用全局与本地掩码选择权重，并在训练过程中动态调整，让参数选择跟着任务变化。",
+    "problem": "多台设备用自己的图片数据适配视觉语言模型时，一部分知识适合共享，另一部分却更贴近各自的数据。只训练一个统一模型，可能忽视本地特点；所有参数都各自训练，又难以高效交流。",
+    "method": "这篇论文研究的是 CLIP 类视觉语言模型的联邦选择性微调，与只针对文本生成的大语言模型并不相同；共同点是都希望在资源受限的联邦场景下，用有限参数完成适配。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Wentao Gu 等，Federated Parameter-Efficient Selective Fine-Tuning for Vision-Language Models via Global-Local Masking，ACM MM，2026。论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3767308.3836098"
+      }
+    ]
+  },
+  {
+    "id": "1127-aflora",
+    "articleNo": "1127",
+    "articleDate": "2026-11-27",
+    "order": 70,
+    "title": "AFLoRA：设备能力不一样，联邦微调的 LoRA 秩怎么分？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "AFLoRA: Adaptive LoRA for Resource-Efficient Federated Fine-Tuning of Large Language Models",
+    "authors": "Yajie Zhou",
+    "cover": "assets/cover-1127-aflora.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource",
+      "lora"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化",
+      "LoRA"
+    ],
+    "keywords": [
+      "AFLoRA",
+      "联邦微调",
+      "资源优化",
+      "LoRA"
+    ],
+    "summary": "如果秩定得太大，弱设备训练慢、上传慢；如果全部按最弱设备配置，强设备又可能得不到充分利用。更麻烦的是，不同设备训练出的适配器大小不同，服务器该怎么合并？",
+    "problem": "联邦微调里，我们希望多台设备各用自己的数据训练，再把学到的东西汇总起来。LoRA 让每台设备只需要训练一小部分参数，但问题并没有结束：设备内存、网络和本地数据都不同，统一设置同一个秩，真的合适吗？",
+    "method": "AFLoRA 的回答是：让每个客户端根据资源和训练状态调整秩，再通过服务端和客户端分工以及秩感知聚合，把异构更新组合起来。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Yajie Zhou 等，AFLoRA: Adaptive LoRA for Resource-Efficient Federated Fine-Tuning of Large Language Models，IEEE Transactions on Mobile Computing，2026。论文",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3732331"
+      }
+    ]
+  },
+  {
+    "id": "1128-fedpipe",
+    "articleNo": "1128",
+    "articleDate": "2026-11-28",
+    "order": 71,
+    "title": "FedPipe：联邦微调大模型，哪些权重要训练？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models",
+    "authors": "Zihan Fang",
+    "cover": "assets/cover-1128-fedpipe.jpg",
+    "topics": [
+      "fine-tuning",
+      "resource",
+      "lora"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化",
+      "LoRA"
+    ],
+    "keywords": [
+      "FedPipe",
+      "联邦微调",
+      "资源优化",
+      "LoRA"
+    ],
+    "summary": "FedPipe 提供的思路是：先识别对训练重要的权重，再结合各服务器资源配置适配器，并考虑量化与聚合。",
+    "problem": "当多台边缘服务器一起微调大模型，加入 LoRA 是一种常见选择。但 LoRA 应该放在哪些权重上？每台服务器应该使用多大的秩和批大小？如果 GPU 显存不同，同一套配置可能让一部分设备很快完成，另一部分设备却迟迟跟不上。",
+    "method": "图：论文 Fig. 8，FedPipe 的服务端与异构边缘服务器流程。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Zihan Fang 等，Automated Federated Pipeline for Parameter-Efficient Fine-Tuning of Large Language Models，IEEE Transactions on Mobile Computing，2026 卷期。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://hub.hku.hk/handle/10722/378443"
+      }
+    ]
   }
 ];
 
@@ -2211,7 +2970,19 @@ const routes = [
       "1031-exomem",
       "1102-npugen",
       "1103-cfmoe",
-      "1107-cosei"
+      "1107-cosei",
+      "1109-defrag",
+      "1110-sail",
+      "1111-e2llm",
+      "1112-ll-ceiot",
+      "1113-leanstream",
+      "1114-slimcaching",
+      "1115-vlmcache",
+      "1116-mzcache",
+      "1117-dybap",
+      "1118-sereno",
+      "1119-crisp",
+      "1120-kvswap"
     ]
   },
   {
@@ -2222,7 +2993,13 @@ const routes = [
       "1104-heimdallm",
       "1106-fwdllm-plus",
       "1107-cosei",
-      "1108-hfedmoe"
+      "1108-hfedmoe",
+      "1109-defrag",
+      "1110-sail",
+      "1111-e2llm",
+      "1112-ll-ceiot",
+      "1117-dybap",
+      "1122-hsplitlora"
     ]
   },
   {
@@ -2277,7 +3054,11 @@ const routes = [
       "527-flm-topk",
       "530-frlora",
       "531-fed-hello",
-      "61-aircomp-lora-disaster"
+      "61-aircomp-lora-disaster",
+      "1122-hsplitlora",
+      "1124-fedfstq",
+      "1127-aflora",
+      "1128-fedpipe"
     ]
   },
   {
@@ -2339,7 +3120,26 @@ const routes = [
       "1103-cfmoe",
       "1105-mobiedit",
       "1107-cosei",
-      "1108-hfedmoe"
+      "1108-hfedmoe",
+      "1109-defrag",
+      "1110-sail",
+      "1111-e2llm",
+      "1112-ll-ceiot",
+      "1113-leanstream",
+      "1114-slimcaching",
+      "1115-vlmcache",
+      "1116-mzcache",
+      "1117-dybap",
+      "1118-sereno",
+      "1119-crisp",
+      "1120-kvswap",
+      "1122-hsplitlora",
+      "1123-fedtunefm",
+      "1124-fedfstq",
+      "1125-fedsept",
+      "1126-pfedmsf",
+      "1127-aflora",
+      "1128-fedpipe"
     ]
   }
 ];

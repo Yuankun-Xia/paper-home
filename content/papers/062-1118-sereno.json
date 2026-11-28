@@ -1,0 +1,39 @@
+{
+  "id": "1118-sereno",
+  "articleNo": "1118",
+  "articleDate": "2026-11-18",
+  "order": 62,
+  "title": "Sereno：手机后台运行大模型，怎样不让前台应用卡顿？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "OSDI",
+  "venueGroup": "OSDI",
+  "paperYear": "2026",
+  "paperName": "Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno",
+  "authors": "Tong Xin",
+  "cover": "assets/cover-1118-sereno.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "Sereno",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "Sereno 发现，在论文测试的手机中，一个关键原因是后台推理和前台应用共同使用有限的内存带宽。作者尝试让推理系统根据竞争情况主动调整执行：既为前台留出空间，也尽量保持后台生成进度。",
+  "problem": "手机在后台运行大模型时，用户可能还在刷消息、看视频或玩游戏。即使大模型不显示在屏幕上，前台应用仍可能突然卡顿。",
+  "method": "手机 CPU、GPU 和 NPU 虽然分工不同，但可能共享同一物理内存。大模型生成 token 时需要不断读取权重，前台绘制界面、处理视频或游戏也需要访问内存。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Tong Xin et al., “Inference in the Shadows: Taming Memory Bandwidth Contention in Mobile LLM Inference with Sereno,” OSDI, 2026. 论文",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://www.usenix.org/conference/osdi26/presentation/xin"
+    }
+  ]
+}

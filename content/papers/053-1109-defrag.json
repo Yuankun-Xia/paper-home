@@ -1,0 +1,37 @@
+{
+  "id": "1109-defrag",
+  "articleNo": "1109",
+  "articleDate": "2026-11-09",
+  "order": 53,
+  "title": "DEFRAG：单个小模型知识不够，多台边缘设备能一起回答吗？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG",
+  "authors": "Jiaxing Li",
+  "cover": "assets/cover-1109-defrag.jpg",
+  "topics": [
+    "edge-inference",
+    "resource",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "keywords": [
+    "DEFRAG",
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "summary": "检索增强生成，也就是 RAG，提供了一条思路：先找到相关资料，再把资料和问题一起交给模型回答。 可如果知识分别存放在不同设备上，每台设备又只有有限存储和不同算力，系统该去哪检索、让谁生成？",
+  "problem": "在手机或边缘网关上运行小模型，能把一部分计算留在本地，但小模型参数有限，对专业问题和新知识的覆盖也可能不足。把问题全部发给云端大模型可以提高能力，却会带来网络依赖和服务成本。",
+  "method": "DEFRAG 将多台边缘设备组织起来，共享知识并提供模型服务；它同时考虑检索内容、生成模型和资源开销，尝试在回答质量与成本之间作选择。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Jiaxing Li et al., “From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG,” IEEE Transactions on Mobile Computing, 2026.",
+  "links": []
+}

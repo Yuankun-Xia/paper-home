@@ -1,0 +1,46 @@
+{
+  "id": "1124-fedfstq",
+  "articleNo": "1124",
+  "articleDate": "2026-11-24",
+  "order": 67,
+  "title": "Fed-FSTQ：联邦微调只传 LoRA 还太慢？让重要信息用更高精度",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "Fed-FSTQ: Fisher-Guided Token Quantization for Communication-Efficient Federated Fine-Tuning of LLMs on Edge Devices",
+  "authors": "Changyu Li",
+  "cover": "assets/cover-1124-fedfstq.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource",
+    "lora"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化",
+    "LoRA"
+  ],
+  "keywords": [
+    "FedFSTQ",
+    "联邦微调",
+    "资源优化",
+    "LoRA"
+  ],
+  "summary": "继续压缩更新似乎很直接：所有参数统一量化，或者只保留幅值最大的更新。但训练数据里的信息并不等价，某些少见的否定词、领域术语虽然出现得少，却可能对损失影响很大。怎样减少上行数据，又尽量保住重要信息？",
+  "problem": "LoRA 让联邦微调不必上传完整大模型，但训练要进行很多轮，设备之间的网络速度也不一样。对同步训练来说，慢设备上传得太久，一整轮都要等。",
+  "method": "Fed-FSTQ 从训练时的 token 敏感度入手，把它传递到适配器参数，再决定哪些坐标保留、各用多少位上传。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Changyu Li 等，Fed-FSTQ: Fisher-Guided Token Quantization for Communication-Efficient Federated Fine-Tuning of LLMs on Edge Devices，IEEE TMC，2026。论文｜预印本",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3711494"
+    },
+    {
+      "label": "预印本",
+      "url": "https://arxiv.org/abs/2604.25421"
+    }
+  ]
+}

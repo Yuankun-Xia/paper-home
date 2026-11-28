@@ -1,0 +1,37 @@
+{
+  "id": "1110-sail",
+  "articleNo": "1110",
+  "articleDate": "2026-11-10",
+  "order": 54,
+  "title": "SAIL：大模型开头、小模型续写，端云协同能只交接一次吗？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "MobiSys",
+  "venueGroup": "MobiSys",
+  "paperYear": "2026",
+  "paperName": "SAIL: Redesigning Collaborative Language Inference with a Single Server-to-Mobile Handoff",
+  "authors": "Gibum Park",
+  "cover": "assets/cover-1110-sail.jpg",
+  "topics": [
+    "edge-inference",
+    "resource",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "keywords": [
+    "SAIL",
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "summary": "已有端云协作方式可以让设备与服务器共同生成，但如果在生成过程中反复交换数据、等待对方确认，网络延迟就会不断累积。",
+  "problem": "手机本地的小模型响应快，但遇到复杂推理问题时，回答质量可能不够；服务器上的大模型通常更强，却需要等待网络和远端计算。能不能让两个模型分工，既保留一部分大模型能力，又减少交互等待？",
+  "method": "SAIL 提出另一种分工：服务器大模型先生成一段开头，再把这段前缀交给设备上的小模型，由小模型继续完成后续内容。 作者围绕什么时候交接、等待期间设备做什么、网络变化时怎样调整，设计了一套协作机制。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Gibum Park et al., “SAIL: Redesigning Collaborative Language Inference with a Single Server-to-Mobile Handoff,” MobiSys, 2026.",
+  "links": []
+}

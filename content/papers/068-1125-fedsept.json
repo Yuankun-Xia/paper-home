@@ -1,0 +1,43 @@
+{
+  "id": "1125-fedsept",
+  "articleNo": "1125",
+  "articleDate": "2026-11-25",
+  "order": 68,
+  "title": "FedSEPT：设备数据不同，还要保护隐私，联邦提示微调怎么做？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ACM MM",
+  "venueGroup": "ACM MM",
+  "paperYear": "2026",
+  "paperName": "Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach",
+  "authors": "Yuhua Wang",
+  "cover": "assets/cover-1125-fedsept.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化"
+  ],
+  "keywords": [
+    "FedSEPT",
+    "联邦微调",
+    "资源优化"
+  ],
+  "summary": "一个共享提示可以跨设备传播知识，却可能把不同设备的特点过度平均；换成多个提示专家能表达更多差异，通信空间和差分隐私噪声又会随之成为负担。",
+  "problem": "假设多家机构想共同适配一个视觉语言模型：有的图片更像花卉，有的主要是宠物，彼此又不愿上传原始数据。联邦提示微调允许各方只调整少量提示参数，但参数少不代表更新一定不泄露信息。",
+  "method": "FedSEPT 的办法是：把每个专家拆成低秩共享部分和本地私有残差，只保护并聚合共享因子，再按样本选择如何融合专家。 本文研究的是 CLIP 类视觉语言模型的联邦提示调优，不是直接微调聊天大模型。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Yuhua Wang 等，Towards Privacy-Preserving Federated Prompt Tuning under Data Heterogeneity: A Subspace-Decomposed Expert Approach，ACM MM，2026。论文｜代码",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2607.21417"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/yuCoryx/FedSEPT"
+    }
+  ]
+}

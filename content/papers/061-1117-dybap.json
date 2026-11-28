@@ -1,0 +1,42 @@
+{
+  "id": "1117-dybap",
+  "articleNo": "1117",
+  "articleDate": "2026-11-17",
+  "order": 61,
+  "title": "DyBAP：多个用户同时请求，多台边缘设备怎样分配大模型？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "Joint Optimization of Dynamic Batching and Adaptive Partitioning for Distributed LLMs Inference in Mobile Edge Computing",
+  "authors": "Tong Zheng",
+  "cover": "assets/cover-1117-dybap.jpg",
+  "topics": [
+    "edge-inference",
+    "resource",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "keywords": [
+    "DyBAP",
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "summary": "DyBAP 把问题拆成两个相互关联的决定：同一模型块的请求要不要合成一批，以及下一个模型块交给哪台设备执行。 论文在端、边、云协同场景中研究这两个选择怎样影响等待和资源使用。",
+  "problem": "一台设备跑不动大模型，可以把计算分给其他节点。但当多个用户同时发送请求，设备状态和网络也在变化时，固定切分方案可能很快变得不合适。",
+  "method": "把模型按层或 Transformer 块分配给不同节点，可以缓解单节点资源不足。但上一块算完要传给下一块，较慢的节点和通信都可能让其他节点等待。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Tong Zheng et al., “Joint Optimization of Dynamic Batching and Adaptive Partitioning for Distributed LLMs Inference in Mobile Edge Computing,” IEEE Transactions on Mobile Computing, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1109/TMC.2026.3650838"
+    }
+  ]
+}

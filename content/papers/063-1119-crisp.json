@@ -1,0 +1,39 @@
+{
+  "id": "1119-crisp",
+  "articleNo": "1119",
+  "articleDate": "2026-11-19",
+  "order": 63,
+  "title": "CRISP：MoE 专家太多，边缘设备怎样少搬一点、算快一点？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "MobiCom",
+  "venueGroup": "MobiCom",
+  "paperYear": "2026",
+  "paperName": "CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers",
+  "authors": "Congwei Zhang",
+  "cover": "assets/cover-1119-crisp.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "CRISP",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "能不能少加载一点专家权重？统一裁剪所有专家虽然直接，却可能损失常用组合的能力；简单跳过一个专家，也可能跳过了更重要的那个。",
+  "problem": "MoE 模型每次只激活少量专家，但专家总数仍然很大。当显存装不下所有专家时，系统需要在运行时把它们从内存搬到 GPU；专家计算可能还没花多久，数据搬运已经让设备等了很久。",
+  "method": "CRISP 根据专家组合出现的频率和组合内部的不同作用，决定每个专家使用多大计算宽度，再安排权重加载和计算重叠。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Congwei Zhang et al., “CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers,” MobiCom, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1145/3795866.3844472"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "1122-hsplitlora",
+  "articleNo": "1122",
+  "articleDate": "2026-11-22",
+  "order": 65,
+  "title": "HSplitLoRA：设备跑不动大模型？把模型切开，再按能力分配 LoRA",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models",
+  "authors": "Zheng Lin",
+  "cover": "assets/cover-1122-hsplitlora.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource",
+    "collaboration",
+    "lora"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化",
+    "多设备协同",
+    "LoRA"
+  ],
+  "keywords": [
+    "HSplitLoRA",
+    "联邦微调",
+    "资源优化",
+    "多设备协同",
+    "LoRA"
+  ],
+  "summary": "当设备性能差距很大时，统一的 LoRA 秩和模型切分位置可能让弱设备无法按时完成训练；允许设备使用不同秩以后，服务器又不能简单地对不同形状的矩阵直接求平均。",
+  "problem": "联邦微调不要求大家把原始数据交给服务器，却仍有一道门槛：设备得先有能力参与训练。 LoRA 减少了需要更新的参数，但前向、反向计算和模型中间状态仍会占用资源。",
+  "method": "HSplitLoRA 把这两个问题连在一起解决：先识别哪些权重值得训练，再按设备资源调整 LoRA 秩和切分位置，最后用拼接方式聚合异构适配器。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Zheng Lin 等，HSplitLoRA: A Heterogeneous Split Parameter-Efficient Fine-Tuning Framework for Large Language Models，IEEE TMC，2026。",
+  "links": []
+}

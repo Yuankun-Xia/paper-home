@@ -1,0 +1,39 @@
+{
+  "id": "1114-slimcaching",
+  "articleNo": "1114",
+  "articleDate": "2026-11-14",
+  "order": 58,
+  "title": "SlimCaching：多台边缘设备放不下所有专家，MoE 怎样协同推理？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "SlimCaching: Edge Caching of Mixture-of-Experts for Distributed Inference",
+  "authors": "Qian Chen",
+  "cover": "assets/cover-1114-slimcaching.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "SlimCaching",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "前面介绍的 CFMoE 关注单台边缘设备怎样管理专家。这次讨论另一种设置：多台边缘服务器和云端共同保存专家，用户请求到来时去合适的位置调用。",
+  "problem": "MoE 大模型拥有许多“专家”，生成一个 token 时通常只调用其中少数几个。但即使每次只用一小部分，设备仍然需要能够找到这些可能被选中的专家；专家总量大时，单台设备的存储很快就会不够。",
+  "method": "SlimCaching 提出的问题是：边缘服务器的缓存有限，究竟应该分别保存哪些专家，才能减少多用户生成过程中的平均延迟？",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Qian Chen et al., “SlimCaching: Edge Caching of Mixture-of-Experts for Distributed Inference,” IEEE Transactions on Mobile Computing, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1109/TMC.2026.3664415"
+    }
+  ]
+}

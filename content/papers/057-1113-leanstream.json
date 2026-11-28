@@ -1,0 +1,39 @@
+{
+  "id": "1113-leanstream",
+  "articleNo": "1113",
+  "articleDate": "2026-11-13",
+  "order": 57,
+  "title": "LeanStream：内存装不下大模型，怎样边读取边推理？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "MobiCom",
+  "venueGroup": "MobiCom",
+  "paperYear": "2026",
+  "paperName": "LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference",
+  "authors": "Renyuan Liu",
+  "cover": "assets/cover-1113-leanstream.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "LeanStream",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "能否提前预测下一步需要哪些权重，一边计算一边读取？预测太早，掌握的信息不充分，可能读错；等计算完全结束再预测，结果虽然更及时，读取又很难和当前计算重叠。",
+  "problem": "手机或边缘设备运行大模型时，内存装不下全部权重，一个直接办法是把部分权重放到闪存或 SSD，需要时再读取。可是存储读取远慢于内存：如果每算一层都停下来等数据，设备的计算能力也会被浪费。",
+  "method": "LeanStream 的想法是：不把预测当成一次性决定，而是在计算进行时不断利用部分结果修正读取和执行优先级。 它同时调整设备间协调方式、缓存和预测器，让这个过程尽可能轻量。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Renyuan Liu et al., “LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference,” MobiCom, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1145/3795866.3844470"
+    }
+  ]
+}

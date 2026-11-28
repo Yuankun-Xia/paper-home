@@ -1,0 +1,39 @@
+{
+  "id": "1115-vlmcache",
+  "articleNo": "1115",
+  "articleDate": "2026-11-15",
+  "order": 59,
+  "title": "VLMCache：手机连续看相似画面，能不能不用每次都重新理解？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "MobiSys",
+  "venueGroup": "MobiSys",
+  "paperYear": "2026",
+  "paperName": "VLMCache: Efficient On-Device Vision-Language Model Inference",
+  "authors": "Yinyuan Zhang",
+  "cover": "assets/cover-1115-vlmcache.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "VLMCache",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "如果每次都把整张图重新送入视觉语言模型，设备可能反复计算同一片背景。直接缓存整张图又不够灵活：只要画面局部变了，就可能无法复用。",
+  "problem": "手机视觉助手观察屏幕、摄像头分析连续画面时，相邻两次输入往往有很多相似之处：背景没有变化，变化的只是一个按钮或走过画面的人。",
+  "method": "VLMCache 的思路是：把稳定的背景和变化的前景拆开，对背景保留可复用的计算结果，只对变化区域重新计算。 但前景和背景分开后，模型也会失去一些原本存在的空间关系，论文还需要解决如何把这些信息接回来。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Yinyuan Zhang et al., “VLMCache: Efficient On-Device Vision-Language Model Inference,” MobiSys, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1145/3745756.3809243"
+    }
+  ]
+}

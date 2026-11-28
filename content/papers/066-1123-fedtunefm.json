@@ -1,0 +1,39 @@
+{
+  "id": "1123-fedtunefm",
+  "articleNo": "1123",
+  "articleDate": "2026-11-23",
+  "order": 66,
+  "title": "FedTuneFM：边缘设备训不动基础模型？先压缩，再把知识对齐",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "FedTuneFM: Federated Fine-Tuning of Foundation Models for Mobile Edge Computing via Adaptive Compression and Attention Alignment",
+  "authors": "Yalan Jiang, Bin Song",
+  "cover": "assets/cover-1123-fedtunefm.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化"
+  ],
+  "keywords": [
+    "FedTuneFM",
+    "联邦微调",
+    "资源优化"
+  ],
+  "summary": "但子模型删掉了部分结构，训练时看到的内部表示不再与原模型一致；不同设备压缩程度不同，彼此的更新也未必能直接对齐。压得越狠，节省的计算可能越多，更新偏差也可能越大。",
+  "problem": "一个基础模型太大，不能让每台边缘设备都完整微调。一个自然想法是：服务器把它压缩成子模型，设备只训练较小的版本，再把更新交回来。",
+  "method": "FedTuneFM 的回答是：在层间和层内压缩模型，动态选择值得更新的参数块，再通过多层次注意力对齐减轻压缩造成的不一致。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Yalan Jiang, Bin Song，FedTuneFM: Federated Fine-Tuning of Foundation Models for Mobile Edge Computing via Adaptive Compression and Attention Alignment，IEEE TMC，2026。论文",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3720660"
+    }
+  ]
+}

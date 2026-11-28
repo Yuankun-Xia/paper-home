@@ -1,0 +1,37 @@
+{
+  "id": "1111-e2llm",
+  "articleNo": "1111",
+  "articleDate": "2026-11-11",
+  "order": 55,
+  "title": "E²LLM：多台边缘设备一起写答案，怎样分工才更快？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "E²LLM: Structure-Guided Efficient Inference for LLMs in Distributed Edge-IoT Environments",
+  "authors": "Xingyu Feng",
+  "cover": "assets/cover-1111-e2llm.jpg",
+  "topics": [
+    "edge-inference",
+    "resource",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "keywords": [
+    "E2LLM",
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "summary": "如果让手机、树莓派或边缘网关独自回答复杂问题，它可能需要很长时间处理输入，再逐个生成输出。只把输入交给一台边缘服务器，又可能无法充分利用周围设备的算力。",
+  "problem": "上次介绍的 CoSEI 把模型内部的算子切开，分给多台设备协同执行。这次换一种思路：不把同一个模型的每一步计算拆给大家，而是先把回答拆成几个部分，让多台设备分别生成。",
+  "method": "E²LLM 的做法是：先由边缘端的大模型规划回答结构，再为各部分准备上下文，让多台设备上的小模型并行生成，最后把结果合起来。这里真正要解决的不只是“把任务分出去”，还包括回答能不能拆、不同模型的缓存能不能接上，以及传输开销会不会抵消并行收益。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Xingyu Feng et al., “E²LLM: Structure-Guided Efficient Inference for LLMs in Distributed Edge-IoT Environments,” IEEE Transactions on Mobile Computing, 2026.",
+  "links": []
+}

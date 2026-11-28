@@ -1,0 +1,39 @@
+{
+  "id": "1126-pfedmsf",
+  "articleNo": "1126",
+  "articleDate": "2026-11-26",
+  "order": 69,
+  "title": "pFedMSF：联邦微调视觉语言模型，哪些参数该共享，哪些该留在本地？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ACM MM",
+  "venueGroup": "ACM MM",
+  "paperYear": "2026",
+  "paperName": "Federated Parameter-Efficient Selective Fine-Tuning for Vision-Language Models via Global-Local Masking",
+  "authors": "Wentao Gu",
+  "cover": "assets/cover-1126-pfedmsf.jpg",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化"
+  ],
+  "keywords": [
+    "pFedMSF",
+    "联邦微调",
+    "资源优化"
+  ],
+  "summary": "pFedMSF 提出一个更细的问题：能否直接从模型参数中选出三类位置——共享更新、本地更新和暂时冻结？ 它利用全局与本地掩码选择权重，并在训练过程中动态调整，让参数选择跟着任务变化。",
+  "problem": "多台设备用自己的图片数据适配视觉语言模型时，一部分知识适合共享，另一部分却更贴近各自的数据。只训练一个统一模型，可能忽视本地特点；所有参数都各自训练，又难以高效交流。",
+  "method": "这篇论文研究的是 CLIP 类视觉语言模型的联邦选择性微调，与只针对文本生成的大语言模型并不相同；共同点是都希望在资源受限的联邦场景下，用有限参数完成适配。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Wentao Gu 等，Federated Parameter-Efficient Selective Fine-Tuning for Vision-Language Models via Global-Local Masking，ACM MM，2026。论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1145/3767308.3836098"
+    }
+  ]
+}

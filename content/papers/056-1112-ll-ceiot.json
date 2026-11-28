@@ -1,0 +1,42 @@
+{
+  "id": "1112-ll-ceiot",
+  "articleNo": "1112",
+  "articleDate": "2026-11-12",
+  "order": 56,
+  "title": "LL-CEIoT：请求越来越多，云和边缘设备怎样分工运行大模型？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "LL-CEIoT: Lightweight LLM-based Collaborative Cloud-Edge Computing for Internet of Things",
+  "authors": "Md Monjurul Karim",
+  "cover": "assets/cover-1112-ll-ceiot.jpg",
+  "topics": [
+    "edge-inference",
+    "resource",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "keywords": [
+    "LL-CEIoT",
+    "端侧推理",
+    "资源优化",
+    "多设备协同"
+  ],
+  "summary": "问题不仅是“用云还是用边缘”。多个请求同时到达时，系统还要决定哪些请求先处理、能否合批、模型用多低的精度，以及设备装不下时怎样放置模型层。",
+  "problem": "智能家居、传感器、语音助手不断产生请求。如果全部交给云端大模型处理，网络等待和服务器负载可能很高；如果都放在附近的边缘设备上，又可能遇到内存不足和任务排队。",
+  "method": "LL-CEIoT 将这些选择放在一个云边协同框架中：先根据设备状态和任务属性确定路由与量化配置，再安排任务批次和模型层部署，尝试平衡响应时间、通信和能耗。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Md Monjurul Karim et al., “LL-CEIoT: Lightweight LLM-based Collaborative Cloud-Edge Computing for Internet of Things,” IEEE Transactions on Mobile Computing, 2026, 录用稿。论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1109/TMC.2026.3737299"
+    }
+  ]
+}

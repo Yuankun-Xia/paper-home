@@ -1,0 +1,39 @@
+{
+  "id": "1120-kvswap",
+  "articleNo": "1120",
+  "articleDate": "2026-11-20",
+  "order": 64,
+  "title": "KVSwap：对话越来越长，边缘设备内存装不下 KV 缓存怎么办？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "MobiSys",
+  "venueGroup": "MobiSys",
+  "paperYear": "2026",
+  "paperName": "KVSwap: Disk-aware KV Cache Offloading for Long-Context On-device Inference",
+  "authors": "Huawei Zhang",
+  "cover": "assets/cover-1120-kvswap.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "KVSwap",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "服务器常把 KV 从 GPU 显存移到 CPU 内存，但许多移动和嵌入式设备的 CPU、GPU 共享物理内存，换个处理器未必能真正腾出系统内存。KVSwap 将完整缓存放到存储设备，再预测每一步真正需要读取哪些部分。",
+  "problem": "让模型读一份长文档或持续处理历史对话，除了模型权重，设备还要保存越来越大的 KV 缓存。模型本身能够放进内存，不代表长上下文也一定放得下。",
+  "method": "自回归生成时，KV 缓存保存历史 token 的注意力键和值，避免每一步重新计算全部历史。上下文和批次增长后，缓存空间也随之增长。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Huawei Zhang et al., “KVSwap: Disk-aware KV Cache Offloading for Long-Context On-device Inference,” MobiSys, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1145/3745756.3809234"
+    }
+  ]
+}

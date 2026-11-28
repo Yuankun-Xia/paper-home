@@ -1,0 +1,39 @@
+{
+  "id": "1116-mzcache",
+  "articleNo": "1116",
+  "articleDate": "2026-11-16",
+  "order": 60,
+  "title": "mzCache：切换几个手机应用后，端侧大模型为什么要重新等？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "MobiCom",
+  "venueGroup": "MobiCom",
+  "paperYear": "2026",
+  "paperName": "mzCache: On-Device LLM Memory Management under Multitasking",
+  "authors": "Hongseung Yu",
+  "cover": "assets/cover-1116-mzcache.jpg",
+  "topics": [
+    "edge-inference",
+    "resource"
+  ],
+  "topicLabels": [
+    "端侧推理",
+    "资源优化"
+  ],
+  "keywords": [
+    "mzCache",
+    "端侧推理",
+    "资源优化"
+  ],
+  "summary": "原因可能是其他应用挤占了内存：模型权重和对话的 KV 缓存被释放或换出，回来时需要从存储读取、解压或重新计算。mzCache 针对这个真实的多任务场景，研究怎样根据内存压力逐步释放，并在下一次请求到来时尽快恢复。",
+  "problem": "你在手机上和本地大模型聊天，中途切去拍照、看视频，过一会儿再回来。模型明明已经加载过，为什么再次提问时还要等很久？",
+  "method": "本地推理不仅需要模型权重，还要保存历史对话形成的 KV 缓存，以避免反复处理全部上下文。对话越长，缓存通常越大。手机还要同时运行其他应用，内存不足时，系统会回收模型数据，甚至结束进程。",
+  "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+  "citation": "Hongseung Yu et al., “mzCache: On-Device LLM Memory Management under Multitasking,” MobiCom, 2026. 论文 DOI",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1145/3795866.3844495"
+    }
+  ]
+}
