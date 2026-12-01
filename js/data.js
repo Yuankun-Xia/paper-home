@@ -2886,6 +2886,129 @@ const papers = [
         "url": "https://hub.hku.hk/handle/10722/378443"
       }
     ]
+  },
+  {
+    "id": "1129-uniflow",
+    "articleNo": "1129",
+    "articleDate": "2026-11-29",
+    "order": 72,
+    "title": "UniFLoW：图片、语音和文字分散在不同设备，怎么一起微调？",
+    "venue": "ICML",
+    "paperName": "UniFLoW: Universal Multi-Modal Federated LoRA Fine-Tuning Framework with Analytical Aggregation",
+    "authors": "Haoyuan Liang",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "data-heterogeneity"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "多模态",
+      "LoRA"
+    ],
+    "keywords": [
+      "视觉语言模型",
+      "语音",
+      "解析聚合"
+    ],
+    "summary": "在不同设备持有不同模态数据时，协作微调多模态大语言模型。",
+    "problem": "图像、语音和文字需要不同编码器；客户端分别平均 LoRA 因子可能使聚合后的更新出现偏差。",
+    "method": "使用模态专用编码器和映射接入共享语言模型，结合两阶段训练与 FedA²-LoRA 解析聚合。",
+    "takeaway": "聚合低秩因子时需要考虑矩阵乘积的一致性；实验覆盖多模态和语言理解任务。",
+    "citation": "Haoyuan Liang et al. UniFLoW: Universal Multi-Modal Federated LoRA Fine-Tuning Framework with Analytical Aggregation. ICML, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.mlr.press/v306/liang26ab.html"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ICML",
+    "paperYear": "2026",
+    "cover": "assets/cover-1129-uniflow.jpg"
+  },
+  {
+    "id": "1130-lyra-fl",
+    "articleNo": "1130",
+    "articleDate": "2026-11-30",
+    "order": 73,
+    "title": "LyRA-FL：无线信道不稳定，联邦学习该让谁先参加？",
+    "venue": "IEEE TMC",
+    "paperName": "LyRA-FL: A Scheduler for Federated Fine-Tuning of Foundation Models in Wireless Networks",
+    "authors": "Ruslan Zhagypar",
+    "topics": [
+      "fine-tuning",
+      "resource",
+      "lyapunov"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "无线调度",
+      "视觉基础模型"
+    ],
+    "keywords": [
+      "客户端选择",
+      "通信可靠性",
+      "公平性"
+    ],
+    "summary": "结合传输成功概率、参与价值和公平性，调度无线联邦基础模型微调。",
+    "problem": "只选择信道好的设备可能遗漏有价值的数据，忽略链路失败又会影响有效更新。",
+    "method": "通过 Lyapunov 虚拟队列平衡长期公平性，结合客户端参与价值和无线成功概率选择设备，并采用 LoRA 微调。",
+    "takeaway": "论文实验使用 SegFormer 视觉语义分割模型；结果不能直接当作文本大模型结果。",
+    "citation": "Ruslan Zhagypar et al. LyRA-FL: A Scheduler for Federated Fine-Tuning of Foundation Models in Wireless Networks. IEEE TMC, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3724239"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "cover": "assets/cover-1130-lyra-fl.jpg"
+  },
+  {
+    "id": "1201-cot-lm",
+    "articleNo": "1201",
+    "articleDate": "2026-12-01",
+    "order": 74,
+    "title": "CoT-LM：大模型不下发，小模型不上传，怎么一起微调？",
+    "venue": "IEEE ToN",
+    "paperName": "Toward Communication-Efficient and Data-Free Collaborative Fine-Tuning Between Small and Large Language Models",
+    "authors": "Zhenya Ma",
+    "topics": [
+      "fine-tuning",
+      "collaboration",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "大小模型协同",
+      "通信优化"
+    ],
+    "keywords": [
+      "合成数据",
+      "小模型反馈",
+      "异步协作"
+    ],
+    "summary": "让云端大模型和本地小模型交换合成数据与反馈，协作适配任务。",
+    "problem": "客户端不便上传私有数据，大模型提供方不愿分发完整权重，客户端还面临计算和通信限制。",
+    "method": "客户端使用私有数据训练小模型，服务器生成合成样本，小模型评价并反馈；服务器据此改进大模型并返回筛选样本。",
+    "takeaway": "原始数据与模型权重不直接交换，但合成样本及反馈仍需通信，也需要考虑信息泄露风险。",
+    "citation": "Zhenya Ma et al. Toward Communication-Efficient and Data-Free Collaborative Fine-Tuning Between Small and Large Language Models. IEEE Transactions on Networking, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TON.2026.3695944"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "IEEE ToN",
+    "paperYear": "2026",
+    "cover": "assets/cover-1201-cot-lm.jpg"
   }
 ];
 
@@ -2999,7 +3122,8 @@ const routes = [
       "1111-e2llm",
       "1112-ll-ceiot",
       "1117-dybap",
-      "1122-hsplitlora"
+      "1122-hsplitlora",
+      "1201-cot-lm"
     ]
   },
   {
@@ -3035,7 +3159,8 @@ const routes = [
       "516-latency-energy",
       "517-streaming-energy",
       "518-semi-async-sfl",
-      "63-freezing-power"
+      "63-freezing-power",
+      "1130-lyra-fl"
     ]
   },
   {
@@ -3058,7 +3183,8 @@ const routes = [
       "1122-hsplitlora",
       "1124-fedfstq",
       "1127-aflora",
-      "1128-fedpipe"
+      "1128-fedpipe",
+      "1129-uniflow"
     ]
   },
   {
@@ -3139,7 +3265,10 @@ const routes = [
       "1125-fedsept",
       "1126-pfedmsf",
       "1127-aflora",
-      "1128-fedpipe"
+      "1128-fedpipe",
+      "1129-uniflow",
+      "1130-lyra-fl",
+      "1201-cot-lm"
     ]
   }
 ];

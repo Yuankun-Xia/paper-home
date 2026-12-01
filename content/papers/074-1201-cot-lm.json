@@ -1,0 +1,41 @@
+{
+  "id": "1201-cot-lm",
+  "articleNo": "1201",
+  "articleDate": "2026-12-01",
+  "order": 74,
+  "title": "CoT-LM：大模型不下发，小模型不上传，怎么一起微调？",
+  "venue": "IEEE ToN",
+  "paperName": "Toward Communication-Efficient and Data-Free Collaborative Fine-Tuning Between Small and Large Language Models",
+  "authors": "Zhenya Ma",
+  "topics": [
+    "fine-tuning",
+    "collaboration",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "大小模型协同",
+    "通信优化"
+  ],
+  "keywords": [
+    "合成数据",
+    "小模型反馈",
+    "异步协作"
+  ],
+  "summary": "让云端大模型和本地小模型交换合成数据与反馈，协作适配任务。",
+  "problem": "客户端不便上传私有数据，大模型提供方不愿分发完整权重，客户端还面临计算和通信限制。",
+  "method": "客户端使用私有数据训练小模型，服务器生成合成样本，小模型评价并反馈；服务器据此改进大模型并返回筛选样本。",
+  "takeaway": "原始数据与模型权重不直接交换，但合成样本及反馈仍需通信，也需要考虑信息泄露风险。",
+  "citation": "Zhenya Ma et al. Toward Communication-Efficient and Data-Free Collaborative Fine-Tuning Between Small and Large Language Models. IEEE Transactions on Networking, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TON.2026.3695944"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "IEEE ToN",
+  "paperYear": "2026",
+  "cover": "assets/cover-1201-cot-lm.jpg"
+}

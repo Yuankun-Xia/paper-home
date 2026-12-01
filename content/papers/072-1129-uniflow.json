@@ -1,0 +1,41 @@
+{
+  "id": "1129-uniflow",
+  "articleNo": "1129",
+  "articleDate": "2026-11-29",
+  "order": 72,
+  "title": "UniFLoW：图片、语音和文字分散在不同设备，怎么一起微调？",
+  "venue": "ICML",
+  "paperName": "UniFLoW: Universal Multi-Modal Federated LoRA Fine-Tuning Framework with Analytical Aggregation",
+  "authors": "Haoyuan Liang",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "data-heterogeneity"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "多模态",
+    "LoRA"
+  ],
+  "keywords": [
+    "视觉语言模型",
+    "语音",
+    "解析聚合"
+  ],
+  "summary": "在不同设备持有不同模态数据时，协作微调多模态大语言模型。",
+  "problem": "图像、语音和文字需要不同编码器；客户端分别平均 LoRA 因子可能使聚合后的更新出现偏差。",
+  "method": "使用模态专用编码器和映射接入共享语言模型，结合两阶段训练与 FedA²-LoRA 解析聚合。",
+  "takeaway": "聚合低秩因子时需要考虑矩阵乘积的一致性；实验覆盖多模态和语言理解任务。",
+  "citation": "Haoyuan Liang et al. UniFLoW: Universal Multi-Modal Federated LoRA Fine-Tuning Framework with Analytical Aggregation. ICML, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://proceedings.mlr.press/v306/liang26ab.html"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ICML",
+  "paperYear": "2026",
+  "cover": "assets/cover-1129-uniflow.jpg"
+}
