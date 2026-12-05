@@ -3012,6 +3012,7 @@ const papers = [
   },
   {
     "id": "1202-haflq",
+    "cover": "assets/cover-1202-haflq.svg",
     "articleNo": "1202",
     "articleDate": "2026-12-02",
     "order": 75,
@@ -3050,6 +3051,7 @@ const papers = [
   },
   {
     "id": "1203-fedotab",
+    "cover": "assets/cover-1203-fedotab.svg",
     "articleNo": "1203",
     "articleDate": "2026-12-03",
     "order": 76,
@@ -3088,6 +3090,7 @@ const papers = [
   },
   {
     "id": "1204-feddynmask",
+    "cover": "assets/cover-1204-feddynmask.svg",
     "articleNo": "1204",
     "articleDate": "2026-12-04",
     "order": 77,
@@ -3126,6 +3129,7 @@ const papers = [
   },
   {
     "id": "1205-chainfed",
+    "cover": "assets/cover-1205-chainfed.svg",
     "articleNo": "1205",
     "articleDate": "2026-12-05",
     "order": 78,
