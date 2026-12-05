@@ -34,5 +34,6 @@
   "type": "论文精读",
   "level": "进阶",
   "venueGroup": "IEEE TWC",
-  "paperYear": "2026"
+  "paperYear": "2026",
+  "cover": "assets/cover-1202-haflq.svg"
 }
