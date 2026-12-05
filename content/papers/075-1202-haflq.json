@@ -1,0 +1,38 @@
+{
+  "id": "1202-haflq",
+  "articleNo": "1202",
+  "articleDate": "2026-12-02",
+  "order": 75,
+  "title": "HAFLQ：联邦大模型的精度怎么分配？把显存、训练和无线通信一起考虑",
+  "venue": "IEEE TWC",
+  "paperName": "HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-Tuned LLM With Quantization",
+  "authors": "Yang Su",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "边缘智能"
+  ],
+  "summary": "按模型块和秩一分量的重要性调整量化、训练和上传配置，并聚合客户端更新。",
+  "problem": "模型量化、LoRA训练和无线通信面临多重异构资源限制。",
+  "method": "按模型块和秩一分量的重要性调整量化、训练和上传配置，并聚合客户端更新。",
+  "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+  "citation": "Yang Su et al. HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-Tuned LLM With Quantization. IEEE TWC, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TWC.2026.3711528"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "IEEE TWC",
+  "paperYear": "2026"
+}
