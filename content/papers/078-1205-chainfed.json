@@ -1,0 +1,38 @@
+{
+  "id": "1205-chainfed",
+  "articleNo": "1205",
+  "articleDate": "2026-12-05",
+  "order": 78,
+  "title": "ChainFed：端侧显存装不下端到端训练，能不能一层一层地微调？",
+  "venue": "ACL",
+  "paperName": "Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge",
+  "authors": "Yebo Wu",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "边缘智能"
+  ],
+  "summary": "以重叠滑动窗口分阶段优化适配器，并使用全局任务信号与自适应起点。",
+  "problem": "端到端微调的激活和反向传播状态可能超出设备内存。",
+  "method": "以重叠滑动窗口分阶段优化适配器，并使用全局任务信号与自适应起点。",
+  "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+  "citation": "Yebo Wu et al. Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge. ACL, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://aclanthology.org/2026.acl-long.839/"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ACL",
+  "paperYear": "2026"
+}
