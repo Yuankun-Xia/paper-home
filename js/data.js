@@ -3009,6 +3009,158 @@ const papers = [
     "venueGroup": "IEEE ToN",
     "paperYear": "2026",
     "cover": "assets/cover-1201-cot-lm.jpg"
+  },
+  {
+    "id": "1202-haflq",
+    "articleNo": "1202",
+    "articleDate": "2026-12-02",
+    "order": 75,
+    "title": "HAFLQ：联邦大模型的精度怎么分配？把显存、训练和无线通信一起考虑",
+    "venue": "IEEE TWC",
+    "paperName": "HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-Tuned LLM With Quantization",
+    "authors": "Yang Su",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "边缘智能"
+    ],
+    "summary": "按模型块和秩一分量的重要性调整量化、训练和上传配置，并聚合客户端更新。",
+    "problem": "模型量化、LoRA训练和无线通信面临多重异构资源限制。",
+    "method": "按模型块和秩一分量的重要性调整量化、训练和上传配置，并聚合客户端更新。",
+    "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+    "citation": "Yang Su et al. HAFLQ: Heterogeneous Adaptive Federated LoRA Fine-Tuned LLM With Quantization. IEEE TWC, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TWC.2026.3711528"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "IEEE TWC",
+    "paperYear": "2026"
+  },
+  {
+    "id": "1203-fedotab",
+    "articleNo": "1203",
+    "articleDate": "2026-12-03",
+    "order": 76,
+    "title": "FedOTAB：只传 LoRA 的一个矩阵，如何减少通信又控制聚合误差？",
+    "venue": "IEEE TMC",
+    "paperName": "Federated LoRA Fine-Tuning of LLMs With Only Transmitting Matrix A or B",
+    "authors": "Yiming Chen",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "边缘智能"
+    ],
+    "summary": "客户端交替训练和传输一个因子，服务器通过受约束的近似重建控制聚合误差。",
+    "problem": "LoRA 因子通信开销较高，分别聚合会产生误差。",
+    "method": "客户端交替训练和传输一个因子，服务器通过受约束的近似重建控制聚合误差。",
+    "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+    "citation": "Yiming Chen et al. Federated LoRA Fine-Tuning of LLMs With Only Transmitting Matrix A or B. IEEE TMC, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3696859"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026"
+  },
+  {
+    "id": "1204-feddynmask",
+    "articleNo": "1204",
+    "articleDate": "2026-12-04",
+    "order": 77,
+    "title": "FedDynMask：哪些参数值得共享？用动态掩码划分公共区和私人区",
+    "venue": "IEEE INFOCOM",
+    "paperName": "FedDynMask: Efficient Federated Fine-Tuning for Edge LLMs via Dynamic Sparse Masking",
+    "authors": "Yan Wang",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "边缘智能"
+    ],
+    "summary": "动态个性化掩码选择参数位置，服务器按参与客户端的掩码交集聚合公共部分。",
+    "problem": "客户端数据不同，统一共享适配器可能产生通信开销和个性化干扰。",
+    "method": "动态个性化掩码选择参数位置，服务器按参与客户端的掩码交集聚合公共部分。",
+    "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+    "citation": "Yan Wang et al. FedDynMask: Efficient Federated Fine-Tuning for Edge LLMs via Dynamic Sparse Masking. IEEE INFOCOM, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://ieeexplore.ieee.org/document/11571368/"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "IEEE INFOCOM",
+    "paperYear": "2026"
+  },
+  {
+    "id": "1205-chainfed",
+    "articleNo": "1205",
+    "articleDate": "2026-12-05",
+    "order": 78,
+    "title": "ChainFed：端侧显存装不下端到端训练，能不能一层一层地微调？",
+    "venue": "ACL",
+    "paperName": "Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge",
+    "authors": "Yebo Wu",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "资源优化"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "边缘智能"
+    ],
+    "summary": "以重叠滑动窗口分阶段优化适配器，并使用全局任务信号与自适应起点。",
+    "problem": "端到端微调的激活和反向传播状态可能超出设备内存。",
+    "method": "以重叠滑动窗口分阶段优化适配器，并使用全局任务信号与自适应起点。",
+    "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+    "citation": "Yebo Wu et al. Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge. ACL, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://aclanthology.org/2026.acl-long.839/"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ACL",
+    "paperYear": "2026"
   }
 ];
 
@@ -3268,7 +3420,11 @@ const routes = [
       "1128-fedpipe",
       "1129-uniflow",
       "1130-lyra-fl",
-      "1201-cot-lm"
+      "1201-cot-lm",
+      "1202-haflq",
+      "1203-fedotab",
+      "1204-feddynmask",
+      "1205-chainfed"
     ]
   }
 ];
