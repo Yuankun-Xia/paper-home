@@ -1,0 +1,38 @@
+{
+  "id": "1203-fedotab",
+  "articleNo": "1203",
+  "articleDate": "2026-12-03",
+  "order": 76,
+  "title": "FedOTAB：只传 LoRA 的一个矩阵，如何减少通信又控制聚合误差？",
+  "venue": "IEEE TMC",
+  "paperName": "Federated LoRA Fine-Tuning of LLMs With Only Transmitting Matrix A or B",
+  "authors": "Yiming Chen",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "资源优化"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "边缘智能"
+  ],
+  "summary": "客户端交替训练和传输一个因子，服务器通过受约束的近似重建控制聚合误差。",
+  "problem": "LoRA 因子通信开销较高，分别聚合会产生误差。",
+  "method": "客户端交替训练和传输一个因子，服务器通过受约束的近似重建控制聚合误差。",
+  "takeaway": "方法效果和系统成本取决于论文的具体模型、任务及实验设置。",
+  "citation": "Yiming Chen et al. Federated LoRA Fine-Tuning of LLMs With Only Transmitting Matrix A or B. IEEE TMC, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3696859"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026"
+}
