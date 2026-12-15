@@ -1,0 +1,39 @@
+{
+  "id": "1208-feedsign",
+  "articleNo": "1208",
+  "articleDate": "2026-12-08",
+  "order": 81,
+  "title": "FeedSign：每一步只传 1 bit，联邦大模型还能完成全参数微调吗？",
+  "venue": "TMC",
+  "paperName": "FeedSign: Robust Full-Parameter Federated Fine-Tuning of Large Models With Extremely Low Communication Overhead of One Bit",
+  "authors": "Zhijie Cai、Haolong Chen、Guangxu Zhu、Qingjiang Shi、Kaibin Huang",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "多台设备想用各自的数据共同微调大模型，首先面临两笔开销：客户端需要训练模型，服务器和客户端还需要反复交换更新。模型越大，这两笔账通常越难承担。",
+  "problem": "多台设备想用各自的数据共同微调大模型，首先面临两笔开销：客户端需要训练模型，服务器和客户端还需要反复交换更新。模型越大，这两笔账通常越难承担。",
+  "method": "如果设备不上传模型参数，也不上传完整梯度，只告诉服务器一个“正”或“负”的信号，服务器还能汇总大家的学习结果吗？",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Zhijie Cai、Haolong Chen、Guangxu Zhu、Qingjiang Shi、Kaibin Huang，FeedSign: Robust Full-Parameter Federated Fine-Tuning of Large Models With Extremely Low Communication Overhead of One Bit，TMC，2026。",
+  "links": [
+    {
+      "label": "论文 DOI",
+      "url": "https://doi.org/10.1109/TMC.2026.3677600"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "TMC",
+  "paperYear": "2026",
+  "cover": "assets/cover-1208-feedsign.svg"
+}
