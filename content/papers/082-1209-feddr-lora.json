@@ -1,0 +1,43 @@
+{
+  "id": "1209-feddr-lora",
+  "articleNo": "1209",
+  "articleDate": "2026-12-09",
+  "order": 82,
+  "title": "FedDR-LoRA：客户端标签有噪声，怎样避免错误知识污染全局适配器？",
+  "venue": "ICML",
+  "paperName": "Decoupled Low-Rank Adaptation for Robust Federated Fine-Tuning",
+  "authors": "Xiuwen Fang 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "联邦学习常常假设本地标签可靠，但实际数据可能含错误标注。所有客户端照常训练并聚合时，错误信息也会被共享。FedDR-LoRA 根据 LoRA 两个因子对噪声的不同敏感性设计双分支训练。",
+  "problem": "联邦学习常常假设本地标签可靠，但实际数据可能含错误标注。所有客户端照常训练并聚合时，错误信息也会被共享。FedDR-LoRA 根据 LoRA 两个因子对噪声的不同敏感性设计双分支训练。",
+  "method": "实验对象需先说明：论文主要评估视觉分类任务，并有 RoBERTa-Base 语言理解实验；不能把其结果说成 Llama 或 Qwen 生成式任务的实测效果。它讨论的是预训练模型联邦微调的噪声鲁棒性。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Xiuwen Fang 等，Decoupled Low-Rank Adaptation for Robust Federated Fine-Tuning，ICML，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://proceedings.mlr.press/v306/fang26v.html"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/FangXiuwen/FedDR-LoRA"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ICML",
+  "paperYear": "2026",
+  "cover": "assets/cover-1209-feddr-lora.svg"
+}
