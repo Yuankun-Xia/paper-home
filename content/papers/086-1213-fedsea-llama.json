@@ -1,0 +1,43 @@
+{
+  "id": "1213-fedsea-llama",
+  "articleNo": "1213",
+  "articleDate": "2026-12-13",
+  "order": 86,
+  "title": "端侧放不下大模型怎么办？FedSEA-LLaMA 把模型拆开协同训练",
+  "venue": "AAAI",
+  "paperName": "FedSEA-LLaMA: A Secure, Efficient and Adaptive Federated Splitting Framework for Large Language Models",
+  "authors": "Zishuai Zhang 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "一台边缘设备很难独立训练完整大模型，但服务器又不应直接拿到用户原始数据。能否把模型拆开，让设备保存两端，服务器计算中间部分？",
+  "problem": "一台边缘设备很难独立训练完整大模型，但服务器又不应直接拿到用户原始数据。能否把模型拆开，让设备保存两端，服务器计算中间部分？",
+  "method": "这就是联邦分割学习的基本出发点。FedSEA-LLaMA 在此基础上处理三个实际问题：中间表示可能泄密、设备与服务器之间通信频繁、固定切分位置难以适应不同任务和资源。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Zishuai Zhang 等，FedSEA-LLaMA: A Secure, Efficient and Adaptive Federated Splitting Framework for Large Language Models，AAAI，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40100/44061"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/TAP-LLM/SplitFedLLM/tree/main/FedSEA-LLaMA"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "AAAI",
+  "paperYear": "2026",
+  "cover": "assets/cover-1213-fedsea-llama.svg"
+}
