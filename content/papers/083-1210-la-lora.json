@@ -1,0 +1,39 @@
+{
+  "id": "1210-la-lora",
+  "articleNo": "1210",
+  "articleDate": "2026-12-10",
+  "order": 83,
+  "title": "LA-LoRA：联邦学习加入差分隐私后，LoRA 的两个矩阵为什么更难训练？",
+  "venue": "ICLR",
+  "paperName": "Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models",
+  "authors": "Jin Liu 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "联邦学习不集中原始数据，但上传更新仍可能泄露信息。差分隐私通过裁剪和加噪限制单条记录的影响；然而噪声也可能影响模型训练。LA-LoRA 进一步追问：为什么 LoRA 的双矩阵结构，会让这个权衡变得更复杂？",
+  "problem": "联邦学习不集中原始数据，但上传更新仍可能泄露信息。差分隐私通过裁剪和加噪限制单条记录的影响；然而噪声也可能影响模型训练。LA-LoRA 进一步追问：为什么 LoRA 的双矩阵结构，会让这个权衡变得更复杂？",
+  "method": "论文面向差分隐私联邦微调，讨论三个问题：两个因子的梯度相互耦合、乘积结构中的噪声项，以及全局聚合后的损失曲面。实验包括 Swin 视觉模型与 RoBERTa-Base；不能把视觉数据集上的结果标成生成式 LLM 的测试。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Jin Liu 等，Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models，ICLR，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34b13425b5ba8ad05d97b0043df52ed3-Abstract-Conference.html"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ICLR",
+  "paperYear": "2026",
+  "cover": "assets/cover-1210-la-lora.svg"
+}
