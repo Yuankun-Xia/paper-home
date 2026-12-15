@@ -1,0 +1,43 @@
+{
+  "id": "1215-fedalt",
+  "articleNo": "1215",
+  "articleDate": "2026-12-15",
+  "order": 88,
+  "title": "全局模型不一定适合每个人：FedALT 怎样让联邦大模型实现个性化？",
+  "venue": "AAAI",
+  "paperName": "FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA",
+  "authors": "Jieming Bian 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "不同用户让大模型处理的任务可能完全不同：有人写摘要，有人做分类，还有人回答专业问题。如果每一轮都把所有适配器平均，再让所有人从同一个结果继续训练，其他客户端的更新可能干扰本地任务。",
+  "problem": "不同用户让大模型处理的任务可能完全不同：有人写摘要，有人做分类，还有人回答专业问题。如果每一轮都把所有适配器平均，再让所有人从同一个结果继续训练，其他客户端的更新可能干扰本地任务。",
+  "method": "FedALT 的思路是：每位客户端保留自己的 LoRA，同时接收来自其他客户端的知识，并按输入自适应决定两者如何配合。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Jieming Bian 等，FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA，AAAI，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/39054/43016"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/jmbian/FedALT"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "AAAI",
+  "paperYear": "2026",
+  "cover": "assets/cover-1215-fedalt.svg"
+}
