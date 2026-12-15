@@ -1,0 +1,39 @@
+{
+  "id": "1214-florg",
+  "articleNo": "1214",
+  "articleDate": "2026-12-14",
+  "order": 87,
+  "title": "LoRA 的两个矩阵分别平均，为什么会出错？FLoRG 从 Gram 矩阵重新设计聚合",
+  "venue": "ICLR",
+  "paperName": "FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment",
+  "authors": "Chuiyang Meng, Ming Tang, Vincent W. S. Wong",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "联邦 LoRA 最直观的做法，是每个客户端训练 $A_i$、$B_i$，服务器分别平均后再下发。这个步骤看似自然，却隐藏着一个代数问题：先分别平均再相乘，并不等于先相乘再平均。",
+  "problem": "联邦 LoRA 最直观的做法，是每个客户端训练 $A_i$、$B_i$，服务器分别平均后再下发。这个步骤看似自然，却隐藏着一个代数问题：先分别平均再相乘，并不等于先相乘再平均。",
+  "method": "FLoRG 从这个问题出发，重新设计可训练参数和服务器聚合，并进一步解决分解结果跨轮不一致的问题。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Chuiyang Meng, Ming Tang, Vincent W. S. Wong，FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment，ICLR，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/85ce42cbc4842572cfe7a9a9b8fc95ec-Abstract-Conference.html"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ICLR",
+  "paperYear": "2026",
+  "cover": "assets/cover-1214-florg.svg"
+}
