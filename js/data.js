@@ -3012,7 +3012,6 @@ const papers = [
   },
   {
     "id": "1202-haflq",
-    "cover": "assets/cover-1202-haflq.svg",
     "articleNo": "1202",
     "articleDate": "2026-12-02",
     "order": 75,
@@ -3047,11 +3046,11 @@ const papers = [
     "type": "论文精读",
     "level": "进阶",
     "venueGroup": "IEEE TWC",
-    "paperYear": "2026"
+    "paperYear": "2026",
+    "cover": "assets/cover-1202-haflq.svg"
   },
   {
     "id": "1203-fedotab",
-    "cover": "assets/cover-1203-fedotab.svg",
     "articleNo": "1203",
     "articleDate": "2026-12-03",
     "order": 76,
@@ -3086,11 +3085,11 @@ const papers = [
     "type": "论文精读",
     "level": "进阶",
     "venueGroup": "IEEE TMC",
-    "paperYear": "2026"
+    "paperYear": "2026",
+    "cover": "assets/cover-1203-fedotab.svg"
   },
   {
     "id": "1204-feddynmask",
-    "cover": "assets/cover-1204-feddynmask.svg",
     "articleNo": "1204",
     "articleDate": "2026-12-04",
     "order": 77,
@@ -3125,11 +3124,11 @@ const papers = [
     "type": "论文精读",
     "level": "进阶",
     "venueGroup": "IEEE INFOCOM",
-    "paperYear": "2026"
+    "paperYear": "2026",
+    "cover": "assets/cover-1204-feddynmask.svg"
   },
   {
     "id": "1205-chainfed",
-    "cover": "assets/cover-1205-chainfed.svg",
     "articleNo": "1205",
     "articleDate": "2026-12-05",
     "order": 78,
@@ -3164,7 +3163,422 @@ const papers = [
     "type": "论文精读",
     "level": "进阶",
     "venueGroup": "ACL",
-    "paperYear": "2026"
+    "paperYear": "2026",
+    "cover": "assets/cover-1205-chainfed.svg"
+  },
+  {
+    "id": "1206-fedproxy",
+    "articleNo": "1206",
+    "articleDate": "2026-12-06",
+    "order": 79,
+    "title": "FedProxy：大模型不下发，代理小模型如何替它学回客户端知识？",
+    "venue": "ACL",
+    "paperName": "FedProxy: Federated Fine-Tuning of LLMs via Proxy SLMs and Heterogeneity-Aware Fusion",
+    "authors": "Tao Fan 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "客户端拥有任务数据，服务端拥有大模型。直接下发完整大模型可能带来算力开销和模型权重保护问题。FedProxy 让服务器先构造代理小模型，让客户端在代理上学习，再把知识融合回原模型。",
+    "problem": "客户端拥有任务数据，服务端拥有大模型。直接下发完整大模型可能带来算力开销和模型权重保护问题。FedProxy 让服务器先构造代理小模型，让客户端在代理上学习，再把知识融合回原模型。",
+    "method": "和前面介绍的 CoT-LM 相比，FedProxy 的关键交换对象是代理模型及其更新；两者都涉及大小模型，但一个使用代理训练与参数融合，另一个主要交换合成样本和反馈。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Tao Fan 等，FedProxy: Federated Fine-Tuning of LLMs via Proxy SLMs and Heterogeneity-Aware Fusion，ACL，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://aclanthology.org/2026.acl-long.794/"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ACL",
+    "paperYear": "2026",
+    "cover": "assets/cover-1206-fedproxy.svg"
+  },
+  {
+    "id": "1207-smartfed",
+    "articleNo": "1207",
+    "articleDate": "2026-12-07",
+    "order": 80,
+    "title": "SmartFed：把已有 LoRA 拆成秩一专家，让边缘设备按需复用",
+    "venue": "ICML",
+    "paperName": "Don’t Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly",
+    "authors": "Yebo Wu 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "针对新任务，每次都从头训练适配器，可能重复学习已有技能。SmartFed 将已有 LoRA 拆成细粒度专家，针对输入和资源选择一部分使用，再通过配额控制不同矩阵的专家数量。",
+    "problem": "针对新任务，每次都从头训练适配器，可能重复学习已有技能。SmartFed 将已有 LoRA 拆成细粒度专家，针对输入和资源选择一部分使用，再通过配额控制不同矩阵的专家数量。",
+    "method": "简单线性合并多个 LoRA 可能产生不需要的跨适配器交叉项；若把每个完整适配器作为一个专家，粒度又较粗。论文提出 Mixture of Rank-Wise Experts，简称 MoRE，将复用粒度下沉到秩一分量。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Yebo Wu 等，Don’t Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly，ICML，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.mlr.press/v306/wu26ab.html"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/benmagnifico/SmartFed"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ICML",
+    "paperYear": "2026",
+    "cover": "assets/cover-1207-smartfed.svg"
+  },
+  {
+    "id": "1208-feedsign",
+    "articleNo": "1208",
+    "articleDate": "2026-12-08",
+    "order": 81,
+    "title": "FeedSign：每一步只传 1 bit，联邦大模型还能完成全参数微调吗？",
+    "venue": "TMC",
+    "paperName": "FeedSign: Robust Full-Parameter Federated Fine-Tuning of Large Models With Extremely Low Communication Overhead of One Bit",
+    "authors": "Zhijie Cai、Haolong Chen、Guangxu Zhu、Qingjiang Shi、Kaibin Huang",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "多台设备想用各自的数据共同微调大模型，首先面临两笔开销：客户端需要训练模型，服务器和客户端还需要反复交换更新。模型越大，这两笔账通常越难承担。",
+    "problem": "多台设备想用各自的数据共同微调大模型，首先面临两笔开销：客户端需要训练模型，服务器和客户端还需要反复交换更新。模型越大，这两笔账通常越难承担。",
+    "method": "如果设备不上传模型参数，也不上传完整梯度，只告诉服务器一个“正”或“负”的信号，服务器还能汇总大家的学习结果吗？",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Zhijie Cai、Haolong Chen、Guangxu Zhu、Qingjiang Shi、Kaibin Huang，FeedSign: Robust Full-Parameter Federated Fine-Tuning of Large Models With Extremely Low Communication Overhead of One Bit，TMC，2026。",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1109/TMC.2026.3677600"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "TMC",
+    "paperYear": "2026",
+    "cover": "assets/cover-1208-feedsign.svg"
+  },
+  {
+    "id": "1209-feddr-lora",
+    "articleNo": "1209",
+    "articleDate": "2026-12-09",
+    "order": 82,
+    "title": "FedDR-LoRA：客户端标签有噪声，怎样避免错误知识污染全局适配器？",
+    "venue": "ICML",
+    "paperName": "Decoupled Low-Rank Adaptation for Robust Federated Fine-Tuning",
+    "authors": "Xiuwen Fang 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "联邦学习常常假设本地标签可靠，但实际数据可能含错误标注。所有客户端照常训练并聚合时，错误信息也会被共享。FedDR-LoRA 根据 LoRA 两个因子对噪声的不同敏感性设计双分支训练。",
+    "problem": "联邦学习常常假设本地标签可靠，但实际数据可能含错误标注。所有客户端照常训练并聚合时，错误信息也会被共享。FedDR-LoRA 根据 LoRA 两个因子对噪声的不同敏感性设计双分支训练。",
+    "method": "实验对象需先说明：论文主要评估视觉分类任务，并有 RoBERTa-Base 语言理解实验；不能把其结果说成 Llama 或 Qwen 生成式任务的实测效果。它讨论的是预训练模型联邦微调的噪声鲁棒性。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Xiuwen Fang 等，Decoupled Low-Rank Adaptation for Robust Federated Fine-Tuning，ICML，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.mlr.press/v306/fang26v.html"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/FangXiuwen/FedDR-LoRA"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ICML",
+    "paperYear": "2026",
+    "cover": "assets/cover-1209-feddr-lora.svg"
+  },
+  {
+    "id": "1210-la-lora",
+    "articleNo": "1210",
+    "articleDate": "2026-12-10",
+    "order": 83,
+    "title": "LA-LoRA：联邦学习加入差分隐私后，LoRA 的两个矩阵为什么更难训练？",
+    "venue": "ICLR",
+    "paperName": "Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models",
+    "authors": "Jin Liu 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "联邦学习不集中原始数据，但上传更新仍可能泄露信息。差分隐私通过裁剪和加噪限制单条记录的影响；然而噪声也可能影响模型训练。LA-LoRA 进一步追问：为什么 LoRA 的双矩阵结构，会让这个权衡变得更复杂？",
+    "problem": "联邦学习不集中原始数据，但上传更新仍可能泄露信息。差分隐私通过裁剪和加噪限制单条记录的影响；然而噪声也可能影响模型训练。LA-LoRA 进一步追问：为什么 LoRA 的双矩阵结构，会让这个权衡变得更复杂？",
+    "method": "论文面向差分隐私联邦微调，讨论三个问题：两个因子的梯度相互耦合、乘积结构中的噪声项，以及全局聚合后的损失曲面。实验包括 Swin 视觉模型与 RoBERTa-Base；不能把视觉数据集上的结果标成生成式 LLM 的测试。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Jin Liu 等，Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models，ICLR，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/34b13425b5ba8ad05d97b0043df52ed3-Abstract-Conference.html"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ICLR",
+    "paperYear": "2026",
+    "cover": "assets/cover-1210-la-lora.svg"
+  },
+  {
+    "id": "1211-fedsb",
+    "articleNo": "1211",
+    "articleDate": "2026-12-11",
+    "order": 84,
+    "title": "Fed-SB：只训练一个小方阵，为什么能让 LoRA 聚合变得精确？",
+    "venue": "TMLR",
+    "paperName": "Fed-SB: A Silver Bullet for Extreme Communication Efficiency and Performance in (Private) Federated LoRA Fine-Tuning",
+    "authors": "Raghav Singhal 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "联邦 LoRA 的参数已经比完整模型少，但当 A、B 都由客户端各自训练时，分别平均它们会引入交叉项。Fed-SB 固定共享的 A、B，仅训练中间小矩阵 R，让聚合对可训练量保持线性。",
+    "problem": "联邦 LoRA 的参数已经比完整模型少，但当 A、B 都由客户端各自训练时，分别平均它们会引入交叉项。Fed-SB 固定共享的 A、B，仅训练中间小矩阵 R，让聚合对可训练量保持线性。",
+    "method": "它支持普通和差分隐私设置，本地训练的对象是位于两个固定因子之间的矩阵，而不是两个标准 LoRA 因子均可训练。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Raghav Singhal 等，Fed-SB: A Silver Bullet for Extreme Communication Efficiency and Performance in (Private) Federated LoRA Fine-Tuning，TMLR，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://openreview.net/pdf/e0c4a8e5e2603f4df64ea65fe81d4bd52fc6d0a5.pdf"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/CERT-Lab/fed-sb"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "TMLR",
+    "paperYear": "2026",
+    "cover": "assets/cover-1211-fedsb.svg"
+  },
+  {
+    "id": "1212-ip-fedlora",
+    "articleNo": "1212",
+    "articleDate": "2026-12-12",
+    "order": 85,
+    "title": "加了差分隐私，联邦大模型就不准了？iP-FedLoRA 同时处理设备异构与噪声",
+    "venue": "KDD",
+    "paperName": "Efficient and Differentially Private Federated LLM Fine-Tuning on Heterogeneous Clients",
+    "authors": "Nan Yan 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "联邦微调不上传原始数据，但参数更新仍可能泄露训练信息。差分隐私通过裁剪和加噪来限制单个客户端的影响；问题是，LoRA 的两个矩阵对噪声并不同样敏感，设备可训练的秩也不一样。将所有更新套用同一套噪声处理，可能严重损失精度。",
+    "problem": "联邦微调不上传原始数据，但参数更新仍可能泄露训练信息。差分隐私通过裁剪和加噪来限制单个客户端的影响；问题是，LoRA 的两个矩阵对噪声并不同样敏感，设备可训练的秩也不一样。将所有更新套用同一套噪声处理，可能严重损失精度。",
+    "method": "这篇 KDD 论文提出 iP-FedLoRA，把客户端资源、LoRA 矩阵结构、差分隐私和异构知识聚合放到同一条训练链路中。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Nan Yan 等，Efficient and Differentially Private Federated LLM Fine-Tuning on Heterogeneous Clients，KDD，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1145/3770855.3817914"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/lunan0320/iP-FedLoRA"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "KDD",
+    "paperYear": "2026",
+    "cover": "assets/cover-1212-ip-fedlora.svg"
+  },
+  {
+    "id": "1213-fedsea-llama",
+    "articleNo": "1213",
+    "articleDate": "2026-12-13",
+    "order": 86,
+    "title": "端侧放不下大模型怎么办？FedSEA-LLaMA 把模型拆开协同训练",
+    "venue": "AAAI",
+    "paperName": "FedSEA-LLaMA: A Secure, Efficient and Adaptive Federated Splitting Framework for Large Language Models",
+    "authors": "Zishuai Zhang 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "一台边缘设备很难独立训练完整大模型，但服务器又不应直接拿到用户原始数据。能否把模型拆开，让设备保存两端，服务器计算中间部分？",
+    "problem": "一台边缘设备很难独立训练完整大模型，但服务器又不应直接拿到用户原始数据。能否把模型拆开，让设备保存两端，服务器计算中间部分？",
+    "method": "这就是联邦分割学习的基本出发点。FedSEA-LLaMA 在此基础上处理三个实际问题：中间表示可能泄密、设备与服务器之间通信频繁、固定切分位置难以适应不同任务和资源。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Zishuai Zhang 等，FedSEA-LLaMA: A Secure, Efficient and Adaptive Federated Splitting Framework for Large Language Models，AAAI，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40100/44061"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/TAP-LLM/SplitFedLLM/tree/main/FedSEA-LLaMA"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "AAAI",
+    "paperYear": "2026",
+    "cover": "assets/cover-1213-fedsea-llama.svg"
+  },
+  {
+    "id": "1214-florg",
+    "articleNo": "1214",
+    "articleDate": "2026-12-14",
+    "order": 87,
+    "title": "LoRA 的两个矩阵分别平均，为什么会出错？FLoRG 从 Gram 矩阵重新设计聚合",
+    "venue": "ICLR",
+    "paperName": "FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment",
+    "authors": "Chuiyang Meng, Ming Tang, Vincent W. S. Wong",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "联邦 LoRA 最直观的做法，是每个客户端训练 $A_i$、$B_i$，服务器分别平均后再下发。这个步骤看似自然，却隐藏着一个代数问题：先分别平均再相乘，并不等于先相乘再平均。",
+    "problem": "联邦 LoRA 最直观的做法，是每个客户端训练 $A_i$、$B_i$，服务器分别平均后再下发。这个步骤看似自然，却隐藏着一个代数问题：先分别平均再相乘，并不等于先相乘再平均。",
+    "method": "FLoRG 从这个问题出发，重新设计可训练参数和服务器聚合，并进一步解决分解结果跨轮不一致的问题。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Chuiyang Meng, Ming Tang, Vincent W. S. Wong，FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment，ICLR，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/85ce42cbc4842572cfe7a9a9b8fc95ec-Abstract-Conference.html"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "ICLR",
+    "paperYear": "2026",
+    "cover": "assets/cover-1214-florg.svg"
+  },
+  {
+    "id": "1215-fedalt",
+    "articleNo": "1215",
+    "articleDate": "2026-12-15",
+    "order": 88,
+    "title": "全局模型不一定适合每个人：FedALT 怎样让联邦大模型实现个性化？",
+    "venue": "AAAI",
+    "paperName": "FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA",
+    "authors": "Jieming Bian 等",
+    "topics": [
+      "fine-tuning",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "边缘智能"
+    ],
+    "keywords": [
+      "大模型",
+      "参数高效微调",
+      "协同学习"
+    ],
+    "summary": "不同用户让大模型处理的任务可能完全不同：有人写摘要，有人做分类，还有人回答专业问题。如果每一轮都把所有适配器平均，再让所有人从同一个结果继续训练，其他客户端的更新可能干扰本地任务。",
+    "problem": "不同用户让大模型处理的任务可能完全不同：有人写摘要，有人做分类，还有人回答专业问题。如果每一轮都把所有适配器平均，再让所有人从同一个结果继续训练，其他客户端的更新可能干扰本地任务。",
+    "method": "FedALT 的思路是：每位客户端保留自己的 LoRA，同时接收来自其他客户端的知识，并按输入自适应决定两者如何配合。",
+    "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+    "citation": "Jieming Bian 等，FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA，AAAI，2026。",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/39054/43016"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/jmbian/FedALT"
+      }
+    ],
+    "type": "论文精读",
+    "level": "进阶",
+    "venueGroup": "AAAI",
+    "paperYear": "2026",
+    "cover": "assets/cover-1215-fedalt.svg"
   }
 ];
 
@@ -3428,7 +3842,18 @@ const routes = [
       "1202-haflq",
       "1203-fedotab",
       "1204-feddynmask",
-      "1205-chainfed"
+      "1205-chainfed",
+      "1206-fedproxy",
+      "1207-smartfed",
+      "1208-feedsign",
+      "1209-feddr-lora",
+      "1210-la-lora",
+      "1211-fedsb",
+      "1212-ip-fedlora",
+      "1213-fedsea-llama",
+      "1214-florg",
+      "1215-fedalt"
     ]
   }
 ];
+
