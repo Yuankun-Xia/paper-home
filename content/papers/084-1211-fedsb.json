@@ -1,0 +1,43 @@
+{
+  "id": "1211-fedsb",
+  "articleNo": "1211",
+  "articleDate": "2026-12-11",
+  "order": 84,
+  "title": "Fed-SB：只训练一个小方阵，为什么能让 LoRA 聚合变得精确？",
+  "venue": "TMLR",
+  "paperName": "Fed-SB: A Silver Bullet for Extreme Communication Efficiency and Performance in (Private) Federated LoRA Fine-Tuning",
+  "authors": "Raghav Singhal 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "联邦 LoRA 的参数已经比完整模型少，但当 A、B 都由客户端各自训练时，分别平均它们会引入交叉项。Fed-SB 固定共享的 A、B，仅训练中间小矩阵 R，让聚合对可训练量保持线性。",
+  "problem": "联邦 LoRA 的参数已经比完整模型少，但当 A、B 都由客户端各自训练时，分别平均它们会引入交叉项。Fed-SB 固定共享的 A、B，仅训练中间小矩阵 R，让聚合对可训练量保持线性。",
+  "method": "它支持普通和差分隐私设置，本地训练的对象是位于两个固定因子之间的矩阵，而不是两个标准 LoRA 因子均可训练。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Raghav Singhal 等，Fed-SB: A Silver Bullet for Extreme Communication Efficiency and Performance in (Private) Federated LoRA Fine-Tuning，TMLR，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://openreview.net/pdf/e0c4a8e5e2603f4df64ea65fe81d4bd52fc6d0a5.pdf"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/CERT-Lab/fed-sb"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "TMLR",
+  "paperYear": "2026",
+  "cover": "assets/cover-1211-fedsb.svg"
+}
