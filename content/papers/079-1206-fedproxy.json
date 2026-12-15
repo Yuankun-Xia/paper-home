@@ -1,0 +1,39 @@
+{
+  "id": "1206-fedproxy",
+  "articleNo": "1206",
+  "articleDate": "2026-12-06",
+  "order": 79,
+  "title": "FedProxy：大模型不下发，代理小模型如何替它学回客户端知识？",
+  "venue": "ACL",
+  "paperName": "FedProxy: Federated Fine-Tuning of LLMs via Proxy SLMs and Heterogeneity-Aware Fusion",
+  "authors": "Tao Fan 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "客户端拥有任务数据，服务端拥有大模型。直接下发完整大模型可能带来算力开销和模型权重保护问题。FedProxy 让服务器先构造代理小模型，让客户端在代理上学习，再把知识融合回原模型。",
+  "problem": "客户端拥有任务数据，服务端拥有大模型。直接下发完整大模型可能带来算力开销和模型权重保护问题。FedProxy 让服务器先构造代理小模型，让客户端在代理上学习，再把知识融合回原模型。",
+  "method": "和前面介绍的 CoT-LM 相比，FedProxy 的关键交换对象是代理模型及其更新；两者都涉及大小模型，但一个使用代理训练与参数融合，另一个主要交换合成样本和反馈。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Tao Fan 等，FedProxy: Federated Fine-Tuning of LLMs via Proxy SLMs and Heterogeneity-Aware Fusion，ACL，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://aclanthology.org/2026.acl-long.794/"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ACL",
+  "paperYear": "2026",
+  "cover": "assets/cover-1206-fedproxy.svg"
+}
