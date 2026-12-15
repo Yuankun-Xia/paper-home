@@ -1,0 +1,43 @@
+{
+  "id": "1207-smartfed",
+  "articleNo": "1207",
+  "articleDate": "2026-12-07",
+  "order": 80,
+  "title": "SmartFed：把已有 LoRA 拆成秩一专家，让边缘设备按需复用",
+  "venue": "ICML",
+  "paperName": "Don’t Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly",
+  "authors": "Yebo Wu 等",
+  "topics": [
+    "fine-tuning",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "边缘智能"
+  ],
+  "keywords": [
+    "大模型",
+    "参数高效微调",
+    "协同学习"
+  ],
+  "summary": "针对新任务，每次都从头训练适配器，可能重复学习已有技能。SmartFed 将已有 LoRA 拆成细粒度专家，针对输入和资源选择一部分使用，再通过配额控制不同矩阵的专家数量。",
+  "problem": "针对新任务，每次都从头训练适配器，可能重复学习已有技能。SmartFed 将已有 LoRA 拆成细粒度专家，针对输入和资源选择一部分使用，再通过配额控制不同矩阵的专家数量。",
+  "method": "简单线性合并多个 LoRA 可能产生不需要的跨适配器交叉项；若把每个完整适配器作为一个专家，粒度又较粗。论文提出 Mixture of Rank-Wise Experts，简称 MoRE，将复用粒度下沉到秩一分量。",
+  "takeaway": "方法效果与成本需结合论文中的模型、任务及实验设置理解。",
+  "citation": "Yebo Wu 等，Don’t Reinvent the Wheel, Just Realign the Spokes: Resource-Efficient Federated Fine-Tuning via Rank-Wise Expert Assembly，ICML，2026。",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://proceedings.mlr.press/v306/wu26ab.html"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/benmagnifico/SmartFed"
+    }
+  ],
+  "type": "论文精读",
+  "level": "进阶",
+  "venueGroup": "ICML",
+  "paperYear": "2026",
+  "cover": "assets/cover-1207-smartfed.svg"
+}
