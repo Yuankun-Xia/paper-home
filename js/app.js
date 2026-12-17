@@ -1,5 +1,4 @@
 const favoriteKey = "paper-home-favorites-v1";
-const visitKey = "paper-home-pv-v2";
 
 function readStorage(key, fallback) {
   try {
@@ -76,7 +75,6 @@ createApp({
         favoriteOnly: false
       },
       favorites: new Set(JSON.parse(readStorage(favoriteKey, "[]"))),
-      totalVisits: Number(readStorage(visitKey, "0")),
       activePaperId: "",
       toast: ""
     };
@@ -144,7 +142,7 @@ createApp({
     resultSummary() {
       const topicLabel = this.topicDefinitions.find((topic) => topic.id === this.state.topic)?.label || "全部";
       const routeLabel = this.routes.find((route) => route.id === this.state.route)?.title || "全部路线";
-      return `匹配 ${this.filteredPapers.length}/${this.papers.length} 篇 · ${topicLabel} · ${routeLabel} · ${this.totalVisits} 次访问`;
+      return `匹配 ${this.filteredPapers.length}/${this.papers.length} 篇 · ${topicLabel} · ${routeLabel}`;
     },
 
     activePaper() {
@@ -153,7 +151,6 @@ createApp({
   },
 
   mounted() {
-    this.recordPageView();
     document.addEventListener("keydown", this.onKeydown);
     if (runtimeMessage) runtimeMessage.hidden = true;
   },
@@ -194,16 +191,10 @@ createApp({
 
     showDetail(id) {
       this.activePaperId = id;
-      this.recordPageView();
     },
 
     closeDetail() {
       this.activePaperId = "";
-    },
-
-    recordPageView() {
-      this.totalVisits += 1;
-      writeStorage(visitKey, String(this.totalVisits));
     },
 
     showToast(message) {
