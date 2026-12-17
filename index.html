@@ -171,15 +171,11 @@
                   :href="link.url"
                   target="_blank"
                   rel="noopener"
-                  :data-visit-id="paper.id"
-                  @click="recordPageView"
                 >{{ link.label }}</a>
                 <a
                   v-if="wechatArticleLinks[paper.articleDate]"
                   class="link"
                   :href="wechatArticleLinks[paper.articleDate]"
-                  :data-visit-id="paper.id"
-                  @click="recordPageView"
                 >微信公众号</a>
                 <button class="link" type="button" @click="showDetail(paper.id)">详情</button>
                 <button class="link" type="button" @click="writeClipboard(paper.citation, '已复制引用')">复制引用</button>
@@ -194,6 +190,9 @@
 
     <footer>
       <p>公众号菜单栏「论文」入口 · 持续更新中</p>
+      <p>
+        <img src="https://hits.sh/yuankun-xia.github.io/paper-home.svg?label=%E7%B4%AF%E8%AE%A1%E8%AE%BF%E9%97%AE%E6%AC%A1%E6%95%B0&amp;color=0f766e" alt="累计访问次数" referrerpolicy="no-referrer">
+      </p>
     </footer>
 
     <section class="modal" v-if="activePaper" aria-modal="true" role="dialog" aria-labelledby="modalTitle" @click.self="closeDetail">
@@ -208,7 +207,6 @@
         </div>
         <div class="detail-block"><b>论文/主题</b><p>{{ activePaper.paperName }}</p></div>
         <div v-if="activePaper.authors" class="detail-block"><b>作者</b><p>{{ activePaper.authors }}</p></div>
-        <div class="detail-block"><b>网页访问</b><p>{{ totalVisits }} 次</p></div>
         <div class="detail-block"><b>核心问题</b><p>{{ activePaper.problem }}</p></div>
         <div class="detail-block"><b>方法线索</b><p>{{ activePaper.method }}</p></div>
         <div class="detail-block"><b>阅读收获</b><p>{{ activePaper.takeaway }}</p></div>
@@ -223,15 +221,11 @@
             :href="link.url"
             target="_blank"
             rel="noopener"
-            :data-visit-id="activePaper.id"
-            @click="recordPageView"
           >{{ link.label }}</a>
           <a
             v-if="wechatArticleLinks[activePaper.articleDate]"
             class="link"
             :href="wechatArticleLinks[activePaper.articleDate]"
-            :data-visit-id="activePaper.id"
-            @click="recordPageView"
           >微信公众号</a>
         </div>
       </div>
@@ -244,6 +238,6 @@
   <script src="js/vendor/vue.global.prod.js" onerror="document.getElementById('runtimeMessage').textContent='Vue 运行库加载失败，请检查 js/vendor/vue.global.prod.js 是否存在。';"></script>
   <script src="js/data.js?v=20261217"></script>
   <script src="js/wechat-articles.js"></script>
-  <script src="js/app.js?v=20261217"></script>
+  <script src="js/app.js?v=20261217-pv"></script>
 </body>
 </html>
