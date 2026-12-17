@@ -1,0 +1,41 @@
+{
+  "id": "1217-fedzo",
+  "articleNo": "1217",
+  "articleDate": "2026-12-17",
+  "order": 90,
+  "title": "不用反向传播也能联邦微调大模型？零阶优化如何应对数据异构",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ACL",
+  "venueGroup": "ACL",
+  "paperYear": "2026",
+  "paperName": "Global Adaptive Momentum Meets Local Personalized Perturbation: Efficient Federated LLM Fine-Tuning with Zeroth-Order Gradients",
+  "authors": "Zihan Chen, Howard Hao Yang, Tony Quek, Kai Fong Ernest Chong",
+  "cover": "https://img.wemd.app/1797407713122_iq29yd.png",
+  "topics": [
+    "fine-tuning",
+    "ondevice-tuning",
+    "data-heterogeneity"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "零阶优化",
+    "数据异构"
+  ],
+  "keywords": [
+    "个性化扰动",
+    "自适应动量",
+    "前向计算"
+  ],
+  "summary": "这篇 ACL 论文将客户端个性化扰动与服务器自适应动量结合，用前向损失估计联邦微调需要的梯度。",
+  "problem": "反向传播的激活内存开销较高。改用零阶估计后，客户端数据异构也会影响扰动方向和聚合效率。",
+  "method": "客户端根据本地任务组织扰动方向，通过正负扰动损失差估计梯度。服务器利用共享信息重建相关估计，并用全局自适应动量更新。",
+  "takeaway": "比较零阶方法时应一起报告扰动尺度、方向数量、训练效果与通信开销。",
+  "citation": "Chen, Z., Yang, H. H., Quek, T. Q. S., & Chong, K. F. E. Global Adaptive Momentum Meets Local Personalized Perturbation: Efficient Federated LLM Fine-Tuning with Zeroth-Order Gradients. ACL, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://aclanthology.org/2026.acl-long.1851/"
+    }
+  ]
+}
