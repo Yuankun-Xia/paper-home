@@ -63,6 +63,7 @@ createApp({
   data() {
     return {
       papers,
+      wechatArticleLinks: typeof wechatArticles === "undefined" ? {} : wechatArticles,
       topicDefinitions,
       routes,
       state: {
