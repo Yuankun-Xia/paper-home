@@ -1,0 +1,40 @@
+{
+  "id": "1216-ppfedit",
+  "articleNo": "1216",
+  "articleDate": "2026-12-16",
+  "order": 89,
+  "title": "每个客户端只有几条数据，还能联邦微调大模型吗？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ACM TIST",
+  "venueGroup": "ACM TIST",
+  "paperYear": "2026",
+  "paperName": "PPFedIT: Towards Privacy-preserving Federated Instruction Tuning with Few-shot Local Examples",
+  "authors": "Zhuo Zhang 等",
+  "cover": "https://img.wemd.app/1797407368631_xmutpx.png",
+  "topics": [
+    "fine-tuning",
+    "data-heterogeneity"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "少样本",
+    "隐私保护"
+  ],
+  "keywords": [
+    "指令微调",
+    "合成数据",
+    "参数隔离"
+  ],
+  "summary": "PPFedIT 针对客户端本地样本稀缺和隐私保护需求，结合合成数据筛选、隔离训练与本地模型混合实现联邦指令微调。",
+  "problem": "本地指令样本太少容易过拟合，直接用原样本训练共享模型还可能带来信息泄露风险。",
+  "method": "客户端围绕本地少量样本生成候选数据并用本地模型筛选。共享路径使用筛选后的合成样本，本地路径使用原始样本，再在客户端实施模型混合。",
+  "takeaway": "结合消融评估数据扩充、样本筛选和参数混合的贡献，并单独考察隐私风险。",
+  "citation": "Zhang, Z., et al. PPFedIT: Towards Privacy-preserving Federated Instruction Tuning with Few-shot Local Examples. ACM Transactions on Intelligent Systems and Technology, 17(5), 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1145/3806196"
+    }
+  ]
+}
