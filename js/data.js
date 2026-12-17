@@ -3579,6 +3579,87 @@ const papers = [
     "venueGroup": "AAAI",
     "paperYear": "2026",
     "cover": "assets/cover-1215-fedalt.svg"
+  },
+  {
+    "id": "1216-ppfedit",
+    "articleNo": "1216",
+    "articleDate": "2026-12-16",
+    "order": 89,
+    "title": "每个客户端只有几条数据，还能联邦微调大模型吗？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ACM TIST",
+    "venueGroup": "ACM TIST",
+    "paperYear": "2026",
+    "paperName": "PPFedIT: Towards Privacy-preserving Federated Instruction Tuning with Few-shot Local Examples",
+    "authors": "Zhuo Zhang 等",
+    "cover": "https://img.wemd.app/1797407368631_xmutpx.png",
+    "topics": [
+      "fine-tuning",
+      "data-heterogeneity"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "少样本",
+      "隐私保护"
+    ],
+    "keywords": [
+      "指令微调",
+      "合成数据",
+      "参数隔离"
+    ],
+    "summary": "PPFedIT 针对客户端本地样本稀缺和隐私保护需求，结合合成数据筛选、隔离训练与本地模型混合实现联邦指令微调。",
+    "problem": "本地指令样本太少容易过拟合，直接用原样本训练共享模型还可能带来信息泄露风险。",
+    "method": "客户端围绕本地少量样本生成候选数据并用本地模型筛选。共享路径使用筛选后的合成样本，本地路径使用原始样本，再在客户端实施模型混合。",
+    "takeaway": "结合消融评估数据扩充、样本筛选和参数混合的贡献，并单独考察隐私风险。",
+    "citation": "Zhang, Z., et al. PPFedIT: Towards Privacy-preserving Federated Instruction Tuning with Few-shot Local Examples. ACM Transactions on Intelligent Systems and Technology, 17(5), 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1145/3806196"
+      }
+    ]
+  },
+  {
+    "id": "1217-fedzo",
+    "articleNo": "1217",
+    "articleDate": "2026-12-17",
+    "order": 90,
+    "title": "不用反向传播也能联邦微调大模型？零阶优化如何应对数据异构",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ACL",
+    "venueGroup": "ACL",
+    "paperYear": "2026",
+    "paperName": "Global Adaptive Momentum Meets Local Personalized Perturbation: Efficient Federated LLM Fine-Tuning with Zeroth-Order Gradients",
+    "authors": "Zihan Chen, Howard Hao Yang, Tony Quek, Kai Fong Ernest Chong",
+    "cover": "https://img.wemd.app/1797407713122_iq29yd.png",
+    "topics": [
+      "fine-tuning",
+      "ondevice-tuning",
+      "data-heterogeneity"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "零阶优化",
+      "数据异构"
+    ],
+    "keywords": [
+      "个性化扰动",
+      "自适应动量",
+      "前向计算"
+    ],
+    "summary": "这篇 ACL 论文将客户端个性化扰动与服务器自适应动量结合，用前向损失估计联邦微调需要的梯度。",
+    "problem": "反向传播的激活内存开销较高。改用零阶估计后，客户端数据异构也会影响扰动方向和聚合效率。",
+    "method": "客户端根据本地任务组织扰动方向，通过正负扰动损失差估计梯度。服务器利用共享信息重建相关估计，并用全局自适应动量更新。",
+    "takeaway": "比较零阶方法时应一起报告扰动尺度、方向数量、训练效果与通信开销。",
+    "citation": "Chen, Z., Yang, H. H., Quek, T. Q. S., & Chong, K. F. E. Global Adaptive Momentum Meets Local Personalized Perturbation: Efficient Federated LLM Fine-Tuning with Zeroth-Order Gradients. ACL, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://aclanthology.org/2026.acl-long.1851/"
+      }
+    ]
   }
 ];
 
@@ -3704,7 +3785,8 @@ const routes = [
       "1101-prism",
       "1104-heimdallm",
       "1105-mobiedit",
-      "1106-fwdllm-plus"
+      "1106-fwdllm-plus",
+      "1217-fedzo"
     ]
   },
   {
@@ -3852,8 +3934,9 @@ const routes = [
       "1212-ip-fedlora",
       "1213-fedsea-llama",
       "1214-florg",
-      "1215-fedalt"
+      "1215-fedalt",
+      "1216-ppfedit",
+      "1217-fedzo"
     ]
   }
 ];
-
