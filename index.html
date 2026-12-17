@@ -22,7 +22,7 @@
           <span>Edge AI · Federated Learning · Resource Optimization</span>
         </span>
       </a>
-      <a class="link primary" href="https://mp.weixin.qq.com/s/pWlP8SyAf9a7vpzRssCS6Q" target="_blank" rel="noopener noreferrer">微信公众号文章</a>
+      <div class="meta">更新 {{ stats.latest }} · 公众号论文解读</div>
     </header>
 
     <section class="intro" aria-labelledby="page-title">
@@ -174,6 +174,13 @@
                   :data-visit-id="paper.id"
                   @click="recordPageView"
                 >{{ link.label }}</a>
+                <a
+                  v-if="wechatArticleLinks[paper.articleDate]"
+                  class="link"
+                  :href="wechatArticleLinks[paper.articleDate]"
+                  :data-visit-id="paper.id"
+                  @click="recordPageView"
+                >微信公众号</a>
                 <button class="link" type="button" @click="showDetail(paper.id)">详情</button>
                 <button class="link" type="button" @click="writeClipboard(paper.citation, '已复制引用')">复制引用</button>
                 <button class="link" :class="{ 'is-fav': isFavorite(paper.id) }" type="button" @click="toggleFavorite(paper.id)">{{ isFavorite(paper.id) ? "已收藏" : "收藏" }}</button>
@@ -207,7 +214,7 @@
         <div class="detail-block"><b>阅读收获</b><p>{{ activePaper.takeaway }}</p></div>
         <div class="detail-block"><b>关键词</b><p>{{ activePaper.keywords.join("，") }}</p></div>
         <div class="detail-block"><b>引用</b><p>{{ activePaper.citation }}</p></div>
-        <div v-if="activePaper.links.length" class="actions">
+        <div v-if="activePaper.links.length || wechatArticleLinks[activePaper.articleDate]" class="actions">
           <a
             v-for="(link, index) in activePaper.links"
             :key="link.url"
@@ -219,6 +226,13 @@
             :data-visit-id="activePaper.id"
             @click="recordPageView"
           >{{ link.label }}</a>
+          <a
+            v-if="wechatArticleLinks[activePaper.articleDate]"
+            class="link"
+            :href="wechatArticleLinks[activePaper.articleDate]"
+            :data-visit-id="activePaper.id"
+            @click="recordPageView"
+          >微信公众号</a>
         </div>
       </div>
       </div>
@@ -228,7 +242,8 @@
   </main>
 
   <script src="js/vendor/vue.global.prod.js" onerror="document.getElementById('runtimeMessage').textContent='Vue 运行库加载失败，请检查 js/vendor/vue.global.prod.js 是否存在。';"></script>
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/data.js?v=20261217"></script>
+  <script src="js/wechat-articles.js"></script>
+  <script src="js/app.js?v=20261217"></script>
 </body>
 </html>
