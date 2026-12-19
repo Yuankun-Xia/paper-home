@@ -1,0 +1,43 @@
+{
+  "id": "1219-fkl",
+  "articleNo": "1219",
+  "articleDate": "2026-12-19",
+  "order": 92,
+  "title": "联邦大模型一定要交换参数吗？FKL 用知识共享连接不同模型",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "IEEE TMC",
+  "venueGroup": "IEEE TMC",
+  "paperYear": "2026",
+  "paperName": "Efficient and Privacy-Preserving Federated Knowledge Learning for Distributed LLM",
+  "authors": "Wei Sun, Xianda Wang, Zhicheng Liang, Tianyi Gong, Wanshun Lan, Yingchun Chen, Haoyue Li, Fangxin Wang",
+  "cover": "assets/cover-1219-fkl.png",
+  "topics": [
+    "collaboration",
+    "security",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦知识学习",
+    "异构模型",
+    "通信开销"
+  ],
+  "keywords": [
+    "FKL",
+    "联邦微调",
+    "知识聚合",
+    "去标识化",
+    "token 级知识共享"
+  ],
+  "summary": "模型结构不同的机构怎样共同回答一个问题？FKL 让各端保留自己的领域模型，按任务返回经过处理的知识片段，由服务器整合答案。",
+  "problem": "模型结构和参数维度不同时，很难直接平均更新。周期性传输参数还会占用带宽，并可能泄露训练信息。",
+  "method": "服务器将用户任务拆成知识需求，向相关客户端发出请求。各端用本地模型作答，先做去标识化，再返回文本片段。服务器筛选和整合这些内容，生成最终回答。",
+  "takeaway": "比较知识共享与参数交换的通信开销，需要固定任务量和目标效果，合计多次请求与回复的字节数。命名实体密度只能反映部分隐私风险。",
+  "citation": "Sun, W., et al. Efficient and Privacy-Preserving Federated Knowledge Learning for Distributed LLM. IEEE Transactions on Mobile Computing, 25(8), 12653–12669, 2026. https://doi.org/10.1109/TMC.2026.3674545",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3674545"
+    }
+  ]
+}

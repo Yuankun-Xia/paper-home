@@ -3660,6 +3660,98 @@ const papers = [
         "url": "https://aclanthology.org/2026.acl-long.1851/"
       }
     ]
+  },
+  {
+    "id": "1218-she-lora",
+    "articleNo": "1218",
+    "articleDate": "2026-12-18",
+    "order": 91,
+    "title": "联邦大模型不上传数据就安全吗？SHE-LoRA 只加密敏感参数",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ICLR",
+    "venueGroup": "ICLR",
+    "paperYear": "2026",
+    "paperName": "SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA",
+    "authors": "Jianmin Liu, Li Yan, Borui Li, Lei Yu, Chao Shen",
+    "cover": "assets/cover-1218-she-lora.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "security",
+      "rank",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "选择性加密",
+      "异构秩"
+    ],
+    "keywords": [
+      "SHE-LoRA",
+      "同态加密",
+      "敏感列",
+      "LoRA 聚合",
+      "CKKS"
+    ],
+    "summary": "客户端保留原始数据，上传的 LoRA 更新仍可能泄露训练信息。SHE-LoRA 让各端按预算选择需要加密的列，并支持不同秩的适配器一起训练。",
+    "problem": "全量同态加密开销高。各端选出的敏感位置和适配器秩又有差异，服务器如何在有限预算下对齐并聚合更新？",
+    "method": "客户端按敏感性协商列顺序，再按各自预算加密 A 矩阵中的部分列。服务器分别聚合明文和密文更新，客户端解密后结合矩阵分解，恢复适合本地秩的 LoRA 参数。",
+    "takeaway": "判断选择性加密是否值得，要同时比较加密时间、通信量、任务效果和给定攻击条件下的数据重建结果。",
+    "citation": "Liu, J., Yan, L., Li, B., Yu, L., & Shen, C. SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA. ICLR, 2026.",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa905aad9cf059f17761c27e6401f1f0-Paper-Conference.pdf"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/liyan2015/SHE-LoRA"
+      }
+    ]
+  },
+  {
+    "id": "1219-fkl",
+    "articleNo": "1219",
+    "articleDate": "2026-12-19",
+    "order": 92,
+    "title": "联邦大模型一定要交换参数吗？FKL 用知识共享连接不同模型",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "Efficient and Privacy-Preserving Federated Knowledge Learning for Distributed LLM",
+    "authors": "Wei Sun, Xianda Wang, Zhicheng Liang, Tianyi Gong, Wanshun Lan, Yingchun Chen, Haoyue Li, Fangxin Wang",
+    "cover": "assets/cover-1219-fkl.png",
+    "topics": [
+      "collaboration",
+      "security",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦知识学习",
+      "异构模型",
+      "通信开销"
+    ],
+    "keywords": [
+      "FKL",
+      "联邦微调",
+      "知识聚合",
+      "去标识化",
+      "token 级知识共享"
+    ],
+    "summary": "模型结构不同的机构怎样共同回答一个问题？FKL 让各端保留自己的领域模型，按任务返回经过处理的知识片段，由服务器整合答案。",
+    "problem": "模型结构和参数维度不同时，很难直接平均更新。周期性传输参数还会占用带宽，并可能泄露训练信息。",
+    "method": "服务器将用户任务拆成知识需求，向相关客户端发出请求。各端用本地模型作答，先做去标识化，再返回文本片段。服务器筛选和整合这些内容，生成最终回答。",
+    "takeaway": "比较知识共享与参数交换的通信开销，需要固定任务量和目标效果，合计多次请求与回复的字节数。命名实体密度只能反映部分隐私风险。",
+    "citation": "Sun, W., et al. Efficient and Privacy-Preserving Federated Knowledge Learning for Distributed LLM. IEEE Transactions on Mobile Computing, 25(8), 12653–12669, 2026. https://doi.org/10.1109/TMC.2026.3674545",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3674545"
+      }
+    ]
   }
 ];
 
@@ -3774,7 +3866,8 @@ const routes = [
       "1112-ll-ceiot",
       "1117-dybap",
       "1122-hsplitlora",
-      "1201-cot-lm"
+      "1201-cot-lm",
+      "1219-fkl"
     ]
   },
   {
@@ -3836,7 +3929,8 @@ const routes = [
       "1124-fedfstq",
       "1127-aflora",
       "1128-fedpipe",
-      "1129-uniflow"
+      "1129-uniflow",
+      "1218-she-lora"
     ]
   },
   {
@@ -3936,7 +4030,9 @@ const routes = [
       "1214-florg",
       "1215-fedalt",
       "1216-ppfedit",
-      "1217-fedzo"
+      "1217-fedzo",
+      "1218-she-lora",
+      "1219-fkl"
     ]
   }
 ];

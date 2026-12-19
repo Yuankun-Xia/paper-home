@@ -1,0 +1,49 @@
+{
+  "id": "1218-she-lora",
+  "articleNo": "1218",
+  "articleDate": "2026-12-18",
+  "order": 91,
+  "title": "联邦大模型不上传数据就安全吗？SHE-LoRA 只加密敏感参数",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ICLR",
+  "venueGroup": "ICLR",
+  "paperYear": "2026",
+  "paperName": "SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA",
+  "authors": "Jianmin Liu, Li Yan, Borui Li, Lei Yu, Chao Shen",
+  "cover": "assets/cover-1218-she-lora.png",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "security",
+    "rank",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "选择性加密",
+    "异构秩"
+  ],
+  "keywords": [
+    "SHE-LoRA",
+    "同态加密",
+    "敏感列",
+    "LoRA 聚合",
+    "CKKS"
+  ],
+  "summary": "客户端保留原始数据，上传的 LoRA 更新仍可能泄露训练信息。SHE-LoRA 让各端按预算选择需要加密的列，并支持不同秩的适配器一起训练。",
+  "problem": "全量同态加密开销高。各端选出的敏感位置和适配器秩又有差异，服务器如何在有限预算下对齐并聚合更新？",
+  "method": "客户端按敏感性协商列顺序，再按各自预算加密 A 矩阵中的部分列。服务器分别聚合明文和密文更新，客户端解密后结合矩阵分解，恢复适合本地秩的 LoRA 参数。",
+  "takeaway": "判断选择性加密是否值得，要同时比较加密时间、通信量、任务效果和给定攻击条件下的数据重建结果。",
+  "citation": "Liu, J., Yan, L., Li, B., Yu, L., & Shen, C. SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA. ICLR, 2026.",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/fa905aad9cf059f17761c27e6401f1f0-Paper-Conference.pdf"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/liyan2015/SHE-LoRA"
+    }
+  ]
+}
