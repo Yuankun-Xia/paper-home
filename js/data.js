@@ -3752,6 +3752,147 @@ const papers = [
         "url": "https://doi.org/10.1109/TMC.2026.3674545"
       }
     ]
+  },
+  {
+    "id": "1220-securegate",
+    "articleNo": "1220",
+    "articleDate": "2026-12-20",
+    "order": 93,
+    "title": "联邦训练后的大模型仍可能泄露隐私：双 LoRA 怎么控制敏感信息？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ACL",
+    "venueGroup": "ACL",
+    "paperYear": "2026",
+    "paperName": "SecureGate: Learning When to Reveal PII Safely via Token-Gated Dual-Adapters for Federated LLMs",
+    "authors": "Mohamed Shaaban, Mohamed Elmahallawy",
+    "cover": "assets/cover-1220-securegate.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "security"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "双 LoRA",
+      "隐私保护"
+    ],
+    "keywords": [
+      "SecureGate",
+      "PII",
+      "敏感信息",
+      "门控机制",
+      "双适配器"
+    ],
+    "summary": "医院想让模型学会写病历，又不希望其他机构查到患者姓名。SecureGate 用两套 LoRA 分开处理可以共享的知识和仅限本地使用的信息。",
+    "problem": "原始记录留在本地，微调后的模型仍可能记住个人信息。全部脱敏又会影响本地授权业务。",
+    "method": "共享适配器在脱敏数据上训练并参与聚合，另一套适配器用原始数据在本地训练。推理时，门控模块根据控制令牌选择适配器。",
+    "takeaway": "训练前漏掉的敏感字段和推理时错误放行的请求会带来不同风险，需要分别检查脱敏效果与授权行为。",
+    "citation": "Shaaban, M., & Elmahallawy, M. SecureGate: Learning When to Reveal PII Safely via Token-Gated Dual-Adapters for Federated LLMs. Proceedings of ACL 2026, 42593–42610. https://aclanthology.org/2026.acl-long.1972/",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://aclanthology.org/2026.acl-long.1972/"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/wsu-cyber-security-lab-ai/SecureGate"
+      }
+    ]
+  },
+  {
+    "id": "1221-safe-fedllm",
+    "articleNo": "1221",
+    "articleDate": "2026-12-21",
+    "order": 94,
+    "title": "有人在联邦微调中投毒怎么办？Safe-FedLLM 从 LoRA 更新中识别恶意客户端",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ACL",
+    "venueGroup": "ACL",
+    "paperYear": "2026",
+    "paperName": "Safe-FedLLM: Delving into the Safety of Federated Large Language Models",
+    "authors": "Mingxiang Tao, Yu Tian, Wenxuan Tu, Yue Yang, Xue Yang, Xiangyan Tang",
+    "cover": "assets/cover-1221-safe-fedllm.png",
+    "topics": [
+      "fine-tuning",
+      "security",
+      "lora"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "投毒防御",
+      "LoRA 更新"
+    ],
+    "keywords": [
+      "Safe-FedLLM",
+      "LoRA-Probe",
+      "恶意客户端",
+      "轻量探针",
+      "投毒防御"
+    ],
+    "summary": "看不到客户端的原始训练数据，服务器能否发现有害更新？Safe-FedLLM 从 LoRA 参数变化中提取行为特征，用轻量探针辅助聚合决策。",
+    "problem": "服务器需要抑制恶意更新，同时避免把数据分布特殊的正常客户端误判为攻击者。",
+    "method": "用标注过的 LoRA 更新离线训练探针，再用探针得分调整聚合权重。论文比较训练步、客户端和独立影子 LoRA 分支三种检测方式，影子分支只用于检测。",
+    "takeaway": "评估探针时，要同时比较恶意更新漏检、正常更新误判和主任务表现，并关注未见过的攻击与数据分布。",
+    "citation": "Tao, M., et al. Safe-FedLLM: Delving into the Safety of Federated Large Language Models. Proceedings of ACL 2026, 24405–24420. https://aclanthology.org/2026.acl-long.1120/",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://aclanthology.org/2026.acl-long.1120/"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/dmqx/Safe-FedLLM"
+      }
+    ]
+  },
+  {
+    "id": "1222-oblivionis",
+    "articleNo": "1222",
+    "articleDate": "2026-12-22",
+    "order": 95,
+    "title": "数据参与过联邦微调，还能让大模型把它“忘掉”吗？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "AAAI",
+    "venueGroup": "AAAI",
+    "paperYear": "2026",
+    "paperName": "Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models",
+    "authors": "Fuyao Zhang, Xinyu Yan, Tiantong Wu, Wenjie Li, Tianxiang Chen, Yang Cao, Ran Yan, Longtao Huang, Wei Yang Bryan Lim, Qiang Yang",
+    "cover": "assets/cover-1222-oblivionis.png",
+    "topics": [
+      "fine-tuning",
+      "security",
+      "lora"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "机器遗忘",
+      "LoRA"
+    ],
+    "keywords": [
+      "Oblivionis",
+      "联邦遗忘",
+      "数据撤回",
+      "GradDiff",
+      "NPO"
+    ],
+    "summary": "删除本地记录之后，已经进入全局模型的影响怎么办？Oblivionis 把联邦微调与机器遗忘放在一起，比较移除指定数据影响的代价。",
+    "problem": "多轮聚合让各方更新彼此交织。撤回数据时，既要减少指定样本的影响，也要保留其他样本学到的能力。",
+    "method": "框架集成 6 种联邦学习算法和 5 种遗忘算法，对比不同训练与遗忘组合在遗忘集、保留集和其他任务上的表现。",
+    "takeaway": "模型拒答不足以证明已经遗忘。比较遗忘效果时，还应检查保留任务的性能损失和执行成本。",
+    "citation": "Zhang, F., et al. Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models. Proceedings of AAAI 2026. https://ojs.aaai.org/index.php/AAAI/article/download/40045/44006",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40045/44006"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/fyzhang1/Oblivionis"
+      }
+    ]
   }
 ];
 
@@ -3930,7 +4071,10 @@ const routes = [
       "1127-aflora",
       "1128-fedpipe",
       "1129-uniflow",
-      "1218-she-lora"
+      "1218-she-lora",
+      "1220-securegate",
+      "1221-safe-fedllm",
+      "1222-oblivionis"
     ]
   },
   {

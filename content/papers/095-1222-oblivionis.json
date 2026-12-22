@@ -1,0 +1,47 @@
+{
+  "id": "1222-oblivionis",
+  "articleNo": "1222",
+  "articleDate": "2026-12-22",
+  "order": 95,
+  "title": "数据参与过联邦微调，还能让大模型把它“忘掉”吗？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "AAAI",
+  "venueGroup": "AAAI",
+  "paperYear": "2026",
+  "paperName": "Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models",
+  "authors": "Fuyao Zhang, Xinyu Yan, Tiantong Wu, Wenjie Li, Tianxiang Chen, Yang Cao, Ran Yan, Longtao Huang, Wei Yang Bryan Lim, Qiang Yang",
+  "cover": "assets/cover-1222-oblivionis.png",
+  "topics": [
+    "fine-tuning",
+    "security",
+    "lora"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "机器遗忘",
+    "LoRA"
+  ],
+  "keywords": [
+    "Oblivionis",
+    "联邦遗忘",
+    "数据撤回",
+    "GradDiff",
+    "NPO"
+  ],
+  "summary": "删除本地记录之后，已经进入全局模型的影响怎么办？Oblivionis 把联邦微调与机器遗忘放在一起，比较移除指定数据影响的代价。",
+  "problem": "多轮聚合让各方更新彼此交织。撤回数据时，既要减少指定样本的影响，也要保留其他样本学到的能力。",
+  "method": "框架集成 6 种联邦学习算法和 5 种遗忘算法，对比不同训练与遗忘组合在遗忘集、保留集和其他任务上的表现。",
+  "takeaway": "模型拒答不足以证明已经遗忘。比较遗忘效果时，还应检查保留任务的性能损失和执行成本。",
+  "citation": "Zhang, F., et al. Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models. Proceedings of AAAI 2026. https://ojs.aaai.org/index.php/AAAI/article/download/40045/44006",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/download/40045/44006"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/fyzhang1/Oblivionis"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "1221-safe-fedllm",
+  "articleNo": "1221",
+  "articleDate": "2026-12-21",
+  "order": 94,
+  "title": "有人在联邦微调中投毒怎么办？Safe-FedLLM 从 LoRA 更新中识别恶意客户端",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ACL",
+  "venueGroup": "ACL",
+  "paperYear": "2026",
+  "paperName": "Safe-FedLLM: Delving into the Safety of Federated Large Language Models",
+  "authors": "Mingxiang Tao, Yu Tian, Wenxuan Tu, Yue Yang, Xue Yang, Xiangyan Tang",
+  "cover": "assets/cover-1221-safe-fedllm.png",
+  "topics": [
+    "fine-tuning",
+    "security",
+    "lora"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "投毒防御",
+    "LoRA 更新"
+  ],
+  "keywords": [
+    "Safe-FedLLM",
+    "LoRA-Probe",
+    "恶意客户端",
+    "轻量探针",
+    "投毒防御"
+  ],
+  "summary": "看不到客户端的原始训练数据，服务器能否发现有害更新？Safe-FedLLM 从 LoRA 参数变化中提取行为特征，用轻量探针辅助聚合决策。",
+  "problem": "服务器需要抑制恶意更新，同时避免把数据分布特殊的正常客户端误判为攻击者。",
+  "method": "用标注过的 LoRA 更新离线训练探针，再用探针得分调整聚合权重。论文比较训练步、客户端和独立影子 LoRA 分支三种检测方式，影子分支只用于检测。",
+  "takeaway": "评估探针时，要同时比较恶意更新漏检、正常更新误判和主任务表现，并关注未见过的攻击与数据分布。",
+  "citation": "Tao, M., et al. Safe-FedLLM: Delving into the Safety of Federated Large Language Models. Proceedings of ACL 2026, 24405–24420. https://aclanthology.org/2026.acl-long.1120/",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://aclanthology.org/2026.acl-long.1120/"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/dmqx/Safe-FedLLM"
+    }
+  ]
+}

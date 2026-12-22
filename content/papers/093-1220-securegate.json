@@ -1,0 +1,47 @@
+{
+  "id": "1220-securegate",
+  "articleNo": "1220",
+  "articleDate": "2026-12-20",
+  "order": 93,
+  "title": "联邦训练后的大模型仍可能泄露隐私：双 LoRA 怎么控制敏感信息？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ACL",
+  "venueGroup": "ACL",
+  "paperYear": "2026",
+  "paperName": "SecureGate: Learning When to Reveal PII Safely via Token-Gated Dual-Adapters for Federated LLMs",
+  "authors": "Mohamed Shaaban, Mohamed Elmahallawy",
+  "cover": "assets/cover-1220-securegate.png",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "security"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "双 LoRA",
+    "隐私保护"
+  ],
+  "keywords": [
+    "SecureGate",
+    "PII",
+    "敏感信息",
+    "门控机制",
+    "双适配器"
+  ],
+  "summary": "医院想让模型学会写病历，又不希望其他机构查到患者姓名。SecureGate 用两套 LoRA 分开处理可以共享的知识和仅限本地使用的信息。",
+  "problem": "原始记录留在本地，微调后的模型仍可能记住个人信息。全部脱敏又会影响本地授权业务。",
+  "method": "共享适配器在脱敏数据上训练并参与聚合，另一套适配器用原始数据在本地训练。推理时，门控模块根据控制令牌选择适配器。",
+  "takeaway": "训练前漏掉的敏感字段和推理时错误放行的请求会带来不同风险，需要分别检查脱敏效果与授权行为。",
+  "citation": "Shaaban, M., & Elmahallawy, M. SecureGate: Learning When to Reveal PII Safely via Token-Gated Dual-Adapters for Federated LLMs. Proceedings of ACL 2026, 42593–42610. https://aclanthology.org/2026.acl-long.1972/",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://aclanthology.org/2026.acl-long.1972/"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/wsu-cyber-security-lab-ai/SecureGate"
+    }
+  ]
+}
