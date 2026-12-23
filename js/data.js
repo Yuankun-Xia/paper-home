@@ -3893,6 +3893,49 @@ const papers = [
         "url": "https://github.com/fyzhang1/Oblivionis"
       }
     ]
+  },
+  {
+    "id": "1223-fedwave",
+    "articleNo": "1223",
+    "articleDate": "2026-12-23",
+    "order": 96,
+    "title": "4 个 AI 专家一起做决策，为什么只选 2 个？FedWave 的联邦微调实验",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ICML",
+    "venueGroup": "ICML",
+    "paperYear": "2026",
+    "paperName": "Weaving in the Clouds: Achieving Synergistic Collaboration among LLM Agents via Federated Learning",
+    "authors": "Jiaxing Zhao, Hongbin Xie, Yuzhen Lei, Xuan Song, Zhuoran Shi, Lianxin Li, Shuangxue Liu, Haoran Zhang",
+    "cover": "assets/cover-1223-fedwave.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "LoRA",
+      "多智能体协作"
+    ],
+    "keywords": [
+      "FedWave",
+      "VCLayer",
+      "MoE",
+      "专家路由",
+      "DPO"
+    ],
+    "summary": "设计想换材料，采购却要等半年交货。FedWave 让各部门保留各自的专业知识，再按问题挑选专家，共同判断一份订单能否按时交付。",
+    "problem": "数据分散在不同部门，前一环节的决策会改变下一环节的可行方案。直接平均各方 LoRA，容易忽略这种依赖关系。",
+    "method": "价值链层建模环节之间的依赖，联邦 LoRA 保留各角色的专长。共享路由器按输入选择并融合专家，再用不同组合生成的偏好数据做 DPO 训练。",
+    "takeaway": "在汽车业务任务的专家数量对照中，选两位专家得 27.50 分，四位全选为 22.60 分。这个结果取决于任务，不能据此把所有场景的专家数都固定为两位。",
+    "citation": "Zhao, J., et al. Weaving in the Clouds: Achieving Synergistic Collaboration among LLM Agents via Federated Learning. ICML 2026, PMLR 306, pp. 162414–162432. https://proceedings.mlr.press/v306/zhao26bd.html",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://proceedings.mlr.press/v306/zhao26bd.html"
+      }
+    ]
   }
 ];
 
@@ -4008,7 +4051,8 @@ const routes = [
       "1117-dybap",
       "1122-hsplitlora",
       "1201-cot-lm",
-      "1219-fkl"
+      "1219-fkl",
+      "1223-fedwave"
     ]
   },
   {
@@ -4074,7 +4118,8 @@ const routes = [
       "1218-she-lora",
       "1220-securegate",
       "1221-safe-fedllm",
-      "1222-oblivionis"
+      "1222-oblivionis",
+      "1223-fedwave"
     ]
   },
   {
