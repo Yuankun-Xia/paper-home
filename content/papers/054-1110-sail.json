@@ -1,8 +1,8 @@
 {
   "id": "1110-sail",
-  "articleNo": "1110",
-  "articleDate": "2026-11-10",
-  "order": 54,
+  "articleNo": "1109",
+  "articleDate": "2026-11-09",
+  "order": 53,
   "title": "SAIL：大模型开头、小模型续写，端云协同能只交接一次吗？",
   "type": "论文精读",
   "level": "进阶",

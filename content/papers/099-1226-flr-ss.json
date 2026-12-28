@@ -1,0 +1,42 @@
+{
+  "id": "1226-flr-ss",
+  "articleNo": "1226",
+  "articleDate": "2026-12-26",
+  "order": 99,
+  "title": "两个 LoRA 矩阵各留最大的两个数，乘起来怎么全是零？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "TMC",
+  "venueGroup": "TMC",
+  "paperYear": "2026",
+  "paperName": "FLR-SS: Accelerating Federated Large Language Model LoRA Tuning by Structural Sparsification",
+  "authors": "Xiaoxin Su, Yipeng Zhou, Lin Zhu, Quan Z. Sheng, Ennan Zhai, Laizhong Cui",
+  "cover": "assets/cover-1226-flr-ss.png",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "LoRA",
+    "通信优化"
+  ],
+  "keywords": [
+    "FLR-SS",
+    "结构化稀疏",
+    "通信压缩",
+    "FLASC"
+  ],
+  "summary": "两个 LoRA 因子各留绝对值最大的两个数，相乘却可能得到全零矩阵。FLR-SS 从一次内积出发，重新考虑有限的上传额度该留给谁。",
+  "problem": "分别筛选两个因子的元素，可能删掉彼此配对的项。即使留下的数字很大，也未必能在矩阵乘积中贡献有效更新。",
+  "method": "按平方和筛选 B 的行和 A 的列，保留中间维度上的完整内积。利用误差上界分配行列预算，再从缩小后的乘积中挑选上传元素。",
+  "takeaway": "在 20Newsgroups 同分布实验中，相比 FLASC，FLR-SS 达到各自目标准确率所需的累计通信量在 RoBERTa 上少约 66.5%，在 LLaMA 3.2 上少约 7.7%。",
+  "citation": "Xiaoxin Su, Yipeng Zhou, Lin Zhu, Quan Z. Sheng, Ennan Zhai, Laizhong Cui. FLR-SS: Accelerating Federated Large Language Model LoRA Tuning by Structural Sparsification. IEEE Transactions on Mobile Computing, 2026. https://doi.org/10.1109/TMC.2026.3752635",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3752635"
+    }
+  ]
+}

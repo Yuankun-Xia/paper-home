@@ -1,7 +1,7 @@
 {
   "id": "1120-kvswap",
-  "articleNo": "1120",
-  "articleDate": "2026-11-20",
+  "articleNo": "1121",
+  "articleDate": "2026-11-21",
   "order": 64,
   "title": "KVSwap：对话越来越长，边缘设备内存装不下 KV 缓存怎么办？",
   "type": "论文精读",

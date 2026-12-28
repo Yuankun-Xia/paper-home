@@ -2129,47 +2129,10 @@ const papers = [
     ]
   },
   {
-    "id": "1109-defrag",
+    "id": "1110-sail",
     "articleNo": "1109",
     "articleDate": "2026-11-09",
     "order": 53,
-    "title": "DEFRAG：单个小模型知识不够，多台边缘设备能一起回答吗？",
-    "type": "论文精读",
-    "level": "进阶",
-    "venue": "IEEE TMC",
-    "venueGroup": "IEEE TMC",
-    "paperYear": "2026",
-    "paperName": "From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG",
-    "authors": "Jiaxing Li",
-    "cover": "assets/cover-1109-defrag.jpg",
-    "topics": [
-      "edge-inference",
-      "resource",
-      "collaboration"
-    ],
-    "topicLabels": [
-      "端侧推理",
-      "资源优化",
-      "多设备协同"
-    ],
-    "keywords": [
-      "DEFRAG",
-      "端侧推理",
-      "资源优化",
-      "多设备协同"
-    ],
-    "summary": "检索增强生成，也就是 RAG，提供了一条思路：先找到相关资料，再把资料和问题一起交给模型回答。 可如果知识分别存放在不同设备上，每台设备又只有有限存储和不同算力，系统该去哪检索、让谁生成？",
-    "problem": "在手机或边缘网关上运行小模型，能把一部分计算留在本地，但小模型参数有限，对专业问题和新知识的覆盖也可能不足。把问题全部发给云端大模型可以提高能力，却会带来网络依赖和服务成本。",
-    "method": "DEFRAG 将多台边缘设备组织起来，共享知识并提供模型服务；它同时考虑检索内容、生成模型和资源开销，尝试在回答质量与成本之间作选择。",
-    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
-    "citation": "Jiaxing Li et al., “From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG,” IEEE Transactions on Mobile Computing, 2026.",
-    "links": []
-  },
-  {
-    "id": "1110-sail",
-    "articleNo": "1110",
-    "articleDate": "2026-11-10",
-    "order": 54,
     "title": "SAIL：大模型开头、小模型续写，端云协同能只交接一次吗？",
     "type": "论文精读",
     "level": "进阶",
@@ -2204,9 +2167,9 @@ const papers = [
   },
   {
     "id": "1111-e2llm",
-    "articleNo": "1111",
-    "articleDate": "2026-11-11",
-    "order": 55,
+    "articleNo": "1110",
+    "articleDate": "2026-11-10",
+    "order": 54,
     "title": "E²LLM：多台边缘设备一起写答案，怎样分工才更快？",
     "type": "论文精读",
     "level": "进阶",
@@ -2240,10 +2203,86 @@ const papers = [
     "links": []
   },
   {
-    "id": "1112-ll-ceiot",
+    "id": "1109-defrag",
+    "articleNo": "1111",
+    "articleDate": "2026-11-11",
+    "order": 55,
+    "title": "DEFRAG：单个小模型知识不够，多台边缘设备能一起回答吗？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "IEEE TMC",
+    "venueGroup": "IEEE TMC",
+    "paperYear": "2026",
+    "paperName": "From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG",
+    "authors": "Jiaxing Li",
+    "cover": "assets/cover-1109-defrag.jpg",
+    "topics": [
+      "edge-inference",
+      "resource",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "keywords": [
+      "DEFRAG",
+      "端侧推理",
+      "资源优化",
+      "多设备协同"
+    ],
+    "summary": "检索增强生成，也就是 RAG，提供了一条思路：先找到相关资料，再把资料和问题一起交给模型回答。 可如果知识分别存放在不同设备上，每台设备又只有有限存储和不同算力，系统该去哪检索、让谁生成？",
+    "problem": "在手机或边缘网关上运行小模型，能把一部分计算留在本地，但小模型参数有限，对专业问题和新知识的覆盖也可能不足。把问题全部发给云端大模型可以提高能力，却会带来网络依赖和服务成本。",
+    "method": "DEFRAG 将多台边缘设备组织起来，共享知识并提供模型服务；它同时考虑检索内容、生成模型和资源开销，尝试在回答质量与成本之间作选择。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Jiaxing Li et al., “From Cloud to Crowd: Democratizing LLM Service With Decentralized Edge Collaboration for RAG,” IEEE Transactions on Mobile Computing, 2026.",
+    "links": []
+  },
+  {
+    "id": "1113-leanstream",
     "articleNo": "1112",
     "articleDate": "2026-11-12",
     "order": 56,
+    "title": "LeanStream：内存装不下大模型，怎样边读取边推理？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "MobiCom",
+    "venueGroup": "MobiCom",
+    "paperYear": "2026",
+    "paperName": "LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference",
+    "authors": "Renyuan Liu",
+    "cover": "assets/cover-1113-leanstream.jpg",
+    "topics": [
+      "edge-inference",
+      "resource"
+    ],
+    "topicLabels": [
+      "端侧推理",
+      "资源优化"
+    ],
+    "keywords": [
+      "LeanStream",
+      "端侧推理",
+      "资源优化"
+    ],
+    "summary": "能否提前预测下一步需要哪些权重，一边计算一边读取？预测太早，掌握的信息不充分，可能读错；等计算完全结束再预测，结果虽然更及时，读取又很难和当前计算重叠。",
+    "problem": "手机或边缘设备运行大模型时，内存装不下全部权重，一个直接办法是把部分权重放到闪存或 SSD，需要时再读取。可是存储读取远慢于内存：如果每算一层都停下来等数据，设备的计算能力也会被浪费。",
+    "method": "LeanStream 的想法是：不把预测当成一次性决定，而是在计算进行时不断利用部分结果修正读取和执行优先级。 它同时调整设备间协调方式、缓存和预测器，让这个过程尽可能轻量。",
+    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
+    "citation": "Renyuan Liu et al., “LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference,” MobiCom, 2026. 论文 DOI",
+    "links": [
+      {
+        "label": "论文 DOI",
+        "url": "https://doi.org/10.1145/3795866.3844470"
+      }
+    ]
+  },
+  {
+    "id": "1112-ll-ceiot",
+    "articleNo": "1113",
+    "articleDate": "2026-11-13",
+    "order": 57,
     "title": "LL-CEIoT：请求越来越多，云和边缘设备怎样分工运行大模型？",
     "type": "论文精读",
     "level": "进阶",
@@ -2278,45 +2317,6 @@ const papers = [
       {
         "label": "论文 DOI",
         "url": "https://doi.org/10.1109/TMC.2026.3737299"
-      }
-    ]
-  },
-  {
-    "id": "1113-leanstream",
-    "articleNo": "1113",
-    "articleDate": "2026-11-13",
-    "order": 57,
-    "title": "LeanStream：内存装不下大模型，怎样边读取边推理？",
-    "type": "论文精读",
-    "level": "进阶",
-    "venue": "MobiCom",
-    "venueGroup": "MobiCom",
-    "paperYear": "2026",
-    "paperName": "LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference",
-    "authors": "Renyuan Liu",
-    "cover": "assets/cover-1113-leanstream.jpg",
-    "topics": [
-      "edge-inference",
-      "resource"
-    ],
-    "topicLabels": [
-      "端侧推理",
-      "资源优化"
-    ],
-    "keywords": [
-      "LeanStream",
-      "端侧推理",
-      "资源优化"
-    ],
-    "summary": "能否提前预测下一步需要哪些权重，一边计算一边读取？预测太早，掌握的信息不充分，可能读错；等计算完全结束再预测，结果虽然更及时，读取又很难和当前计算重叠。",
-    "problem": "手机或边缘设备运行大模型时，内存装不下全部权重，一个直接办法是把部分权重放到闪存或 SSD，需要时再读取。可是存储读取远慢于内存：如果每算一层都停下来等数据，设备的计算能力也会被浪费。",
-    "method": "LeanStream 的想法是：不把预测当成一次性决定，而是在计算进行时不断利用部分结果修正读取和执行优先级。 它同时调整设备间协调方式、缓存和预测器，让这个过程尽可能轻量。",
-    "takeaway": "基于论文原文和公众号讲解整理；具体适用条件与实验数据请查阅原文。",
-    "citation": "Renyuan Liu et al., “LeanStream: A Speculate-and-Refine Streaming Framework for Efficient on-Device LLM Inference,” MobiCom, 2026. 论文 DOI",
-    "links": [
-      {
-        "label": "论文 DOI",
-        "url": "https://doi.org/10.1145/3795866.3844470"
       }
     ]
   },
@@ -2558,9 +2558,51 @@ const papers = [
     ]
   },
   {
-    "id": "1120-kvswap",
+    "id": "1120-phone-npu",
     "articleNo": "1120",
     "articleDate": "2026-11-20",
+    "order": 63.5,
+    "title": "一文看懂手机 NPU 跑大模型：从 CPU、内存到量化与推理，一篇补齐基础",
+    "type": "入门文章",
+    "level": "基础",
+    "venue": "方法背景",
+    "venueGroup": "方法背景",
+    "paperYear": "",
+    "paperName": "手机 NPU 部署预备知识",
+    "authors": "Edge Intelligence Learning",
+    "cover": "assets/cover-1120-phone-npu.png",
+    "topics": [
+      "intro",
+      "edge-inference",
+      "quantization"
+    ],
+    "topicLabels": [
+      "入门",
+      "端侧推理",
+      "模型量化"
+    ],
+    "keywords": [
+      "手机 NPU",
+      "Roofline",
+      "Prefill",
+      "Decode",
+      "KV Cache",
+      "MLLM",
+      "QNN",
+      "HTP",
+      "W4A16KV8"
+    ],
+    "summary": "手机能装下模型，为什么生成答案还是慢？从读取问题到逐字作答，沿着一次推理看 CPU、GPU、NPU 和内存分别忙些什么。",
+    "problem": "芯片的峰值算力无法直接换算成每秒生成的词元数。输入长度、缓存读写、算子调度和热降频都会改变实测速度。",
+    "method": "用 Roofline 分析计算与带宽的限制，再拆开 Prefill 和 Decode，结合矩阵运算、KV Cache 和量化格式，追踪 MLLM 与 QNN 如何把任务交给 HTP。",
+    "takeaway": "测试前固定模型和输入输出长度，分开记录首词元延迟、生成速度和内存占用。持续运行后再看频率和温度，才能判断短时提速能否保持。",
+    "citation": "Edge Intelligence Learning. 一文看懂手机 NPU 跑大模型：从 CPU、内存到量化与推理，一篇补齐基础. 2026-11-20. https://mp.weixin.qq.com/s/i3qhDuT9a0Hv1s8jtWIAJA",
+    "links": []
+  },
+  {
+    "id": "1120-kvswap",
+    "articleNo": "1121",
+    "articleDate": "2026-11-21",
     "order": 64,
     "title": "KVSwap：对话越来越长，边缘设备内存装不下 KV 缓存怎么办？",
     "type": "论文精读",
@@ -3936,6 +3978,184 @@ const papers = [
         "url": "https://proceedings.mlr.press/v306/zhao26bd.html"
       }
     ]
+  },
+  {
+    "id": "1224-psoft",
+    "articleNo": "1224",
+    "articleDate": "2026-12-24",
+    "order": 97,
+    "title": "同样约 1400 万个参数，LoRA 的秩是 8，PSOFT 怎么做到了 424？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "ICLR",
+    "venueGroup": "ICLR",
+    "paperYear": "2026",
+    "paperName": "Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation",
+    "authors": "Fei Wu, Jia Hu, Geyong Min, Shiqiang Wang",
+    "cover": "assets/cover-1224-psoft.png",
+    "topics": [
+      "lora"
+    ],
+    "topicLabels": [
+      "参数高效微调",
+      "正交变换",
+      "LoRA"
+    ],
+    "keywords": [
+      "PSOFT",
+      "OFT",
+      "SVD",
+      "主子空间",
+      "奇异值分解"
+    ],
+    "summary": "同样微调 LLaMA-3.1-8B，LoRA 用 1420 万个参数做到秩 8，PSOFT 用 1450 万个参数做到秩 424。这两个秩分别在数什么？",
+    "problem": "直接训练高维正交矩阵开销很大。把旋转放进低维分解后，奇异值放在哪一边，又会影响变换能否保留向量的长度和夹角。",
+    "method": "PSOFT 从预训练权重中取出前 r 个奇异方向，冻结剩余部分。它把奇异值放在右侧，在左侧正交基张成的空间里学习旋转，再用缩放向量调整幅度。",
+    "takeaway": "八项常识推理任务上，PSOFT 和 LoRA 的平均准确率分别为 82.54% 和 81.11%。424 表示选出的方向数，不能用它和 8 的比值衡量表达能力。",
+    "citation": "Fei Wu, Jia Hu, Geyong Min, Shiqiang Wang. Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation. ICLR 2026. https://openreview.net/forum?id=FSHrinMArK",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://openreview.net/forum?id=FSHrinMArK"
+      },
+      {
+        "label": "代码",
+        "url": "https://github.com/fei407/PSOFT"
+      }
+    ]
+  },
+  {
+    "id": "1225-paac",
+    "articleNo": "1225",
+    "articleDate": "2026-12-25",
+    "order": 98,
+    "title": "让 AI 帮你退机票，能不能让云端大模型看不到订单号？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "NeurIPS",
+    "venueGroup": "NeurIPS",
+    "paperYear": "2026",
+    "paperName": "Brinton. PAAC: Privacy-Aware Agentic Device-Cloud Collaboration",
+    "authors": "Liangqi Yuan, Wenzhi Fang, Shiqiang Wang, Christopher G",
+    "cover": "assets/cover-1225-paac.png",
+    "topics": [
+      "security",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "端侧安全",
+      "端云协同",
+      "智能体"
+    ],
+    "keywords": [
+      "PAAC",
+      "隐私保护",
+      "工具调用",
+      "脱敏",
+      "ReAct"
+    ],
+    "summary": "帮你退机票的 AI 得拿到订单号，但负责规划步骤的云端模型也需要看到它吗？PAAC 让手机在调用工具时才把代号换回真值。",
+    "problem": "订单号既是隐私，也是工具执行所需的参数。直接删掉它，后续查询就可能失败。把完整结果发回云端，又会让隐私重新暴露。",
+    "method": "设备保留真实参数和代号的映射，云端依据脱敏信息选择动作。设备还原参数、调用工具并筛选返回内容，端云分别更新记忆，共同判断任务是否完成。",
+    "takeaway": "在 115 个零售任务的 P3 设置中，PAAC 的 ReAct 方案准确率为 58.5%，敏感实体残留比例为 16.2%。这项指标无法衡量通过上下文推断身份的风险。",
+    "citation": "Liangqi Yuan, Wenzhi Fang, Shiqiang Wang, Christopher G. Brinton. PAAC: Privacy-Aware Agentic Device-Cloud Collaboration. NeurIPS 2026. https://arxiv.org/abs/2605.08646v2",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://arxiv.org/abs/2605.08646v2"
+      },
+      {
+        "label": "项目主页",
+        "url": "https://liangqiyuan.github.io/PAAC"
+      }
+    ]
+  },
+  {
+    "id": "1226-flr-ss",
+    "articleNo": "1226",
+    "articleDate": "2026-12-26",
+    "order": 99,
+    "title": "两个 LoRA 矩阵各留最大的两个数，乘起来怎么全是零？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "TMC",
+    "venueGroup": "TMC",
+    "paperYear": "2026",
+    "paperName": "FLR-SS: Accelerating Federated Large Language Model LoRA Tuning by Structural Sparsification",
+    "authors": "Xiaoxin Su, Yipeng Zhou, Lin Zhu, Quan Z. Sheng, Ennan Zhai, Laizhong Cui",
+    "cover": "assets/cover-1226-flr-ss.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "LoRA",
+      "通信优化"
+    ],
+    "keywords": [
+      "FLR-SS",
+      "结构化稀疏",
+      "通信压缩",
+      "FLASC"
+    ],
+    "summary": "两个 LoRA 因子各留绝对值最大的两个数，相乘却可能得到全零矩阵。FLR-SS 从一次内积出发，重新考虑有限的上传额度该留给谁。",
+    "problem": "分别筛选两个因子的元素，可能删掉彼此配对的项。即使留下的数字很大，也未必能在矩阵乘积中贡献有效更新。",
+    "method": "按平方和筛选 B 的行和 A 的列，保留中间维度上的完整内积。利用误差上界分配行列预算，再从缩小后的乘积中挑选上传元素。",
+    "takeaway": "在 20Newsgroups 同分布实验中，相比 FLASC，FLR-SS 达到各自目标准确率所需的累计通信量在 RoBERTa 上少约 66.5%，在 LLaMA 3.2 上少约 7.7%。",
+    "citation": "Xiaoxin Su, Yipeng Zhou, Lin Zhu, Quan Z. Sheng, Ennan Zhai, Laizhong Cui. FLR-SS: Accelerating Federated Large Language Model LoRA Tuning by Structural Sparsification. IEEE Transactions on Mobile Computing, 2026. https://doi.org/10.1109/TMC.2026.3752635",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3752635"
+      }
+    ]
+  },
+  {
+    "id": "1228-fedquad",
+    "articleNo": "1228",
+    "articleDate": "2026-12-28",
+    "order": 100,
+    "title": "联邦微调想早点结束，为什么要让最快的设备多算几层？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "TMC",
+    "venueGroup": "TMC",
+    "paperYear": "2026",
+    "paperName": "FedQuad: Adaptive Layer-Wise LoRA Deployment and Activation Quantization for Federated Fine-Tuning",
+    "authors": "Jianchun Liu, Rukuo Li, Hongli Xu, Qianpiao Ma, Jiaming Yan, Liusheng Huang",
+    "cover": "assets/cover-1228-fedquad.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "quantization",
+      "resource"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "LoRA",
+      "激活量化",
+      "资源优化"
+    ],
+    "keywords": [
+      "FedQuad",
+      "异构设备",
+      "逐层聚合",
+      "等待时间",
+      "HetLoRA"
+    ],
+    "summary": "同步训练时，先交卷的设备只能等。把这段时间用来多训练几层 LoRA，能不能让整个系统更早达到目标准确率？",
+    "problem": "多训几层会增加激活内存和反向计算成本。压缩激活能腾出内存，却也要花时间。每台设备能装下的方案和最值得跑的方案未必相同。",
+    "method": "FedQuad 为每种训练深度求出满足内存约束的最少量化层数，用上一轮梯度范数估计收益，结合预计完成时间打分。服务器逐层聚合，只计入实际训练该层的设备。",
+    "takeaway": "在 MNLI 上达到 87.5% 准确率，FedQuad 用了 14213 秒，HetLoRA 用了 20642 秒，约为 1.45 倍加速。若主要瓶颈在上传，还要单独衡量通信耗时。",
+    "citation": "Jianchun Liu, Rukuo Li, Hongli Xu, Qianpiao Ma, Jiaming Yan, Liusheng Huang. FedQuad: Adaptive Layer-Wise LoRA Deployment and Activation Quantization for Federated Fine-Tuning. IEEE Transactions on Mobile Computing, 25(5), 6320–6334, 2026. https://doi.org/10.1109/TMC.2025.3637064",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2025.3637064"
+      }
+    ]
   }
 ];
 
@@ -4021,17 +4241,18 @@ const routes = [
       "1102-npugen",
       "1103-cfmoe",
       "1107-cosei",
-      "1109-defrag",
       "1110-sail",
       "1111-e2llm",
-      "1112-ll-ceiot",
+      "1109-defrag",
       "1113-leanstream",
+      "1112-ll-ceiot",
       "1114-slimcaching",
       "1115-vlmcache",
       "1116-mzcache",
       "1117-dybap",
       "1118-sereno",
       "1119-crisp",
+      "1120-phone-npu",
       "1120-kvswap"
     ]
   },
@@ -4044,15 +4265,16 @@ const routes = [
       "1106-fwdllm-plus",
       "1107-cosei",
       "1108-hfedmoe",
-      "1109-defrag",
       "1110-sail",
       "1111-e2llm",
+      "1109-defrag",
       "1112-ll-ceiot",
       "1117-dybap",
       "1122-hsplitlora",
       "1201-cot-lm",
       "1219-fkl",
-      "1223-fedwave"
+      "1223-fedwave",
+      "1225-paac"
     ]
   },
   {
@@ -4119,7 +4341,10 @@ const routes = [
       "1220-securegate",
       "1221-safe-fedllm",
       "1222-oblivionis",
-      "1223-fedwave"
+      "1223-fedwave",
+      "1224-psoft",
+      "1226-flr-ss",
+      "1228-fedquad"
     ]
   },
   {
@@ -4182,11 +4407,11 @@ const routes = [
       "1105-mobiedit",
       "1107-cosei",
       "1108-hfedmoe",
-      "1109-defrag",
       "1110-sail",
       "1111-e2llm",
-      "1112-ll-ceiot",
+      "1109-defrag",
       "1113-leanstream",
+      "1112-ll-ceiot",
       "1114-slimcaching",
       "1115-vlmcache",
       "1116-mzcache",
@@ -4221,7 +4446,9 @@ const routes = [
       "1216-ppfedit",
       "1217-fedzo",
       "1218-she-lora",
-      "1219-fkl"
+      "1219-fkl",
+      "1226-flr-ss",
+      "1228-fedquad"
     ]
   }
 ];

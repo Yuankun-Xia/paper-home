@@ -1,0 +1,42 @@
+{
+  "id": "1120-phone-npu",
+  "articleNo": "1120",
+  "articleDate": "2026-11-20",
+  "order": 63.5,
+  "title": "一文看懂手机 NPU 跑大模型：从 CPU、内存到量化与推理，一篇补齐基础",
+  "type": "入门文章",
+  "level": "基础",
+  "venue": "方法背景",
+  "venueGroup": "方法背景",
+  "paperYear": "",
+  "paperName": "手机 NPU 部署预备知识",
+  "authors": "Edge Intelligence Learning",
+  "cover": "assets/cover-1120-phone-npu.png",
+  "topics": [
+    "intro",
+    "edge-inference",
+    "quantization"
+  ],
+  "topicLabels": [
+    "入门",
+    "端侧推理",
+    "模型量化"
+  ],
+  "keywords": [
+    "手机 NPU",
+    "Roofline",
+    "Prefill",
+    "Decode",
+    "KV Cache",
+    "MLLM",
+    "QNN",
+    "HTP",
+    "W4A16KV8"
+  ],
+  "summary": "手机能装下模型，为什么生成答案还是慢？从读取问题到逐字作答，沿着一次推理看 CPU、GPU、NPU 和内存分别忙些什么。",
+  "problem": "芯片的峰值算力无法直接换算成每秒生成的词元数。输入长度、缓存读写、算子调度和热降频都会改变实测速度。",
+  "method": "用 Roofline 分析计算与带宽的限制，再拆开 Prefill 和 Decode，结合矩阵运算、KV Cache 和量化格式，追踪 MLLM 与 QNN 如何把任务交给 HTP。",
+  "takeaway": "测试前固定模型和输入输出长度，分开记录首词元延迟、生成速度和内存占用。持续运行后再看频率和温度，才能判断短时提速能否保持。",
+  "citation": "Edge Intelligence Learning. 一文看懂手机 NPU 跑大模型：从 CPU、内存到量化与推理，一篇补齐基础. 2026-11-20. https://mp.weixin.qq.com/s/i3qhDuT9a0Hv1s8jtWIAJA",
+  "links": []
+}

@@ -1,0 +1,45 @@
+{
+  "id": "1228-fedquad",
+  "articleNo": "1228",
+  "articleDate": "2026-12-28",
+  "order": 100,
+  "title": "联邦微调想早点结束，为什么要让最快的设备多算几层？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "TMC",
+  "venueGroup": "TMC",
+  "paperYear": "2026",
+  "paperName": "FedQuad: Adaptive Layer-Wise LoRA Deployment and Activation Quantization for Federated Fine-Tuning",
+  "authors": "Jianchun Liu, Rukuo Li, Hongli Xu, Qianpiao Ma, Jiaming Yan, Liusheng Huang",
+  "cover": "assets/cover-1228-fedquad.png",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "quantization",
+    "resource"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "LoRA",
+    "激活量化",
+    "资源优化"
+  ],
+  "keywords": [
+    "FedQuad",
+    "异构设备",
+    "逐层聚合",
+    "等待时间",
+    "HetLoRA"
+  ],
+  "summary": "同步训练时，先交卷的设备只能等。把这段时间用来多训练几层 LoRA，能不能让整个系统更早达到目标准确率？",
+  "problem": "多训几层会增加激活内存和反向计算成本。压缩激活能腾出内存，却也要花时间。每台设备能装下的方案和最值得跑的方案未必相同。",
+  "method": "FedQuad 为每种训练深度求出满足内存约束的最少量化层数，用上一轮梯度范数估计收益，结合预计完成时间打分。服务器逐层聚合，只计入实际训练该层的设备。",
+  "takeaway": "在 MNLI 上达到 87.5% 准确率，FedQuad 用了 14213 秒，HetLoRA 用了 20642 秒，约为 1.45 倍加速。若主要瓶颈在上传，还要单独衡量通信耗时。",
+  "citation": "Jianchun Liu, Rukuo Li, Hongli Xu, Qianpiao Ma, Jiaming Yan, Liusheng Huang. FedQuad: Adaptive Layer-Wise LoRA Deployment and Activation Quantization for Federated Fine-Tuning. IEEE Transactions on Mobile Computing, 25(5), 6320–6334, 2026. https://doi.org/10.1109/TMC.2025.3637064",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2025.3637064"
+    }
+  ]
+}

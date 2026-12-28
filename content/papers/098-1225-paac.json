@@ -1,0 +1,46 @@
+{
+  "id": "1225-paac",
+  "articleNo": "1225",
+  "articleDate": "2026-12-25",
+  "order": 98,
+  "title": "让 AI 帮你退机票，能不能让云端大模型看不到订单号？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "NeurIPS",
+  "venueGroup": "NeurIPS",
+  "paperYear": "2026",
+  "paperName": "Brinton. PAAC: Privacy-Aware Agentic Device-Cloud Collaboration",
+  "authors": "Liangqi Yuan, Wenzhi Fang, Shiqiang Wang, Christopher G",
+  "cover": "assets/cover-1225-paac.png",
+  "topics": [
+    "security",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "端侧安全",
+    "端云协同",
+    "智能体"
+  ],
+  "keywords": [
+    "PAAC",
+    "隐私保护",
+    "工具调用",
+    "脱敏",
+    "ReAct"
+  ],
+  "summary": "帮你退机票的 AI 得拿到订单号，但负责规划步骤的云端模型也需要看到它吗？PAAC 让手机在调用工具时才把代号换回真值。",
+  "problem": "订单号既是隐私，也是工具执行所需的参数。直接删掉它，后续查询就可能失败。把完整结果发回云端，又会让隐私重新暴露。",
+  "method": "设备保留真实参数和代号的映射，云端依据脱敏信息选择动作。设备还原参数、调用工具并筛选返回内容，端云分别更新记忆，共同判断任务是否完成。",
+  "takeaway": "在 115 个零售任务的 P3 设置中，PAAC 的 ReAct 方案准确率为 58.5%，敏感实体残留比例为 16.2%。这项指标无法衡量通过上下文推断身份的风险。",
+  "citation": "Liangqi Yuan, Wenzhi Fang, Shiqiang Wang, Christopher G. Brinton. PAAC: Privacy-Aware Agentic Device-Cloud Collaboration. NeurIPS 2026. https://arxiv.org/abs/2605.08646v2",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://arxiv.org/abs/2605.08646v2"
+    },
+    {
+      "label": "项目主页",
+      "url": "https://liangqiyuan.github.io/PAAC"
+    }
+  ]
+}

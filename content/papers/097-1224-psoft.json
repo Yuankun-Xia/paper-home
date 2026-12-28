@@ -1,0 +1,45 @@
+{
+  "id": "1224-psoft",
+  "articleNo": "1224",
+  "articleDate": "2026-12-24",
+  "order": 97,
+  "title": "同样约 1400 万个参数，LoRA 的秩是 8，PSOFT 怎么做到了 424？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "ICLR",
+  "venueGroup": "ICLR",
+  "paperYear": "2026",
+  "paperName": "Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation",
+  "authors": "Fei Wu, Jia Hu, Geyong Min, Shiqiang Wang",
+  "cover": "assets/cover-1224-psoft.png",
+  "topics": [
+    "lora"
+  ],
+  "topicLabels": [
+    "参数高效微调",
+    "正交变换",
+    "LoRA"
+  ],
+  "keywords": [
+    "PSOFT",
+    "OFT",
+    "SVD",
+    "主子空间",
+    "奇异值分解"
+  ],
+  "summary": "同样微调 LLaMA-3.1-8B，LoRA 用 1420 万个参数做到秩 8，PSOFT 用 1450 万个参数做到秩 424。这两个秩分别在数什么？",
+  "problem": "直接训练高维正交矩阵开销很大。把旋转放进低维分解后，奇异值放在哪一边，又会影响变换能否保留向量的长度和夹角。",
+  "method": "PSOFT 从预训练权重中取出前 r 个奇异方向，冻结剩余部分。它把奇异值放在右侧，在左侧正交基张成的空间里学习旋转，再用缩放向量调整幅度。",
+  "takeaway": "八项常识推理任务上，PSOFT 和 LoRA 的平均准确率分别为 82.54% 和 81.11%。424 表示选出的方向数，不能用它和 8 的比值衡量表达能力。",
+  "citation": "Fei Wu, Jia Hu, Geyong Min, Shiqiang Wang. Efficient Orthogonal Fine-Tuning with Principal Subspace Adaptation. ICLR 2026. https://openreview.net/forum?id=FSHrinMArK",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://openreview.net/forum?id=FSHrinMArK"
+    },
+    {
+      "label": "代码",
+      "url": "https://github.com/fei407/PSOFT"
+    }
+  ]
+}

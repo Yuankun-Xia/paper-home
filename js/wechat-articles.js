@@ -53,5 +53,9 @@ const wechatArticles = {
   "2026-12-20": "https://mp.weixin.qq.com/s/QHi07OWg89x5FAGVkAKSbw",
   "2026-12-21": "https://mp.weixin.qq.com/s/1MbGD2-p05dmnmbEB0xlXQ",
   "2026-12-22": "https://mp.weixin.qq.com/s/Ig0ZnlmR-MD0jKBFO2dzcQ",
-  "2026-12-23": "https://mp.weixin.qq.com/s/Uz8zWAYOVunD3sANDLVTgw"
+  "2026-12-23": "https://mp.weixin.qq.com/s/Uz8zWAYOVunD3sANDLVTgw",
+  "2026-12-24": "https://mp.weixin.qq.com/s/CtgDdBEFRSoeVnHEPtphog",
+  "2026-12-25": "https://mp.weixin.qq.com/s/zJZtm68bm3Ttc8tdAf6ljQ",
+  "2026-12-26": "https://mp.weixin.qq.com/s/NmLps4a6VTgVJLeg_TN7MQ",
+  "2026-12-28": "https://mp.weixin.qq.com/s/ZUr6OoIeWaw7ibK1Ja0adQ"
 };

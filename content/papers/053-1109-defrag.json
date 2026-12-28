@@ -1,8 +1,8 @@
 {
   "id": "1109-defrag",
-  "articleNo": "1109",
-  "articleDate": "2026-11-09",
-  "order": 53,
+  "articleNo": "1111",
+  "articleDate": "2026-11-11",
+  "order": 55,
   "title": "DEFRAG：单个小模型知识不够，多台边缘设备能一起回答吗？",
   "type": "论文精读",
   "level": "进阶",
