@@ -4156,6 +4156,143 @@ const papers = [
         "url": "https://doi.org/10.1109/TMC.2025.3637064"
       }
     ]
+  },
+  {
+    "id": "1229-wirelesslora",
+    "articleNo": "1229",
+    "articleDate": "2026-12-29",
+    "order": 102,
+    "title": "联邦微调少连几个邻居，参数冲突降了，准确率怎么也掉了 12 个点？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "TMC",
+    "venueGroup": "TMC",
+    "paperYear": "2027",
+    "paperName": "S. Quek, Changchuan Yin. Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA",
+    "authors": "Nuocheng Yang, Sihua Wang, Ouwen Huan, Tony Q",
+    "cover": "assets/cover-1229-wirelesslora.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "multi-task",
+      "collaboration"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "LoRA",
+      "多任务学习",
+      "去中心化协作"
+    ],
+    "keywords": [
+      "WirelessLoRA",
+      "稀疏正交LoRA",
+      "参数碰撞",
+      "隐式混合专家",
+      "无线组网"
+    ],
+    "summary": "设备少连几个邻居，参数碰撞率从 0.173 降到 0.048，平均准确率却降了 12 个百分点。少掉的连接带走了什么？",
+    "problem": "不同任务修改相同参数时会相互干扰。按碰撞风险把设备分组能减少冲突，但每个小组能学到的任务也变少了。",
+    "method": "设备用稀疏掩码和正交设计减少重叠，再按碰撞阈值分组。跨组交换适配器后，推理时根据输入与任务参考向量的匹配程度，选择响应靠前的分量。",
+    "takeaway": "消融实验中，分组后平均准确率从 65.6% 降至 53.6%。加入隐式混合专家后，碰撞率保持在 0.048，平均准确率回升至 74.0%。",
+    "citation": "Nuocheng Yang, Sihua Wang, Ouwen Huan, Tony Q. S. Quek, Changchuan Yin. Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA. IEEE Transactions on Mobile Computing, 26(1), 650–664, 2027（2026 年在线发表）. https://doi.org/10.1109/TMC.2026.3740159",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3740159"
+      }
+    ]
+  },
+  {
+    "id": "1230-leotune",
+    "articleNo": "1230",
+    "articleDate": "2026-12-30",
+    "order": 103,
+    "title": "卫星快飞出覆盖区了，没训完的 TinyLlama 交给谁？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "TMC",
+    "venueGroup": "TMC",
+    "paperYear": "2027",
+    "paperName": "LeoTune: Task Offloading and Adaptive Migration for Multi-Task Federated Fine-Tuning in LEO Satellite-Terrestrial Integrated Networks",
+    "authors": "Yali Lv, Jingpu Duan, Xiaoxi Zhang, Jian Ma, Ke Luo, Tao Zhang, Jiahui Zhou, Shuai Yu, Xiong Li, Xu Chen",
+    "cover": "assets/cover-1230-leotune.png",
+    "topics": [
+      "fine-tuning",
+      "multi-task",
+      "resource",
+      "reinforcement"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "多任务学习",
+      "任务迁移",
+      "强化学习"
+    ],
+    "keywords": [
+      "LeoTune",
+      "低轨卫星",
+      "星地融合",
+      "TinyLlama",
+      "MAPPO",
+      "任务卸载"
+    ],
+    "summary": "卫星还有 30 秒飞出覆盖区，手头的微调只差 20 秒。要留多少时间给下一颗卫星接手？",
+    "problem": "多个用户争用同一颗卫星时，任务可能要中途迁移。交接既要传适配器，也要传可卸载的数据，链路最快的卫星未必有足够资源把任务算完。",
+    "method": "用户先用置信上界选择卸载卫星，敏感样本留在本地。需要迁移时，用户簇筛掉链路、覆盖或资源不满足要求的候选卫星，再用 MAPPO 协调下一跳。",
+    "takeaway": "表 IV 中，LeoTune-Offload 相对 LQ-First 把用户满意率从 55% 提到 65%，卸载算法运行时间也从 1.1 秒增至 488.36 秒。这项耗时衡量求解过程，并非单次星间交接。",
+    "citation": "Yali Lv, Jingpu Duan, Xiaoxi Zhang, Jian Ma, Ke Luo, Tao Zhang, Jiahui Zhou, Shuai Yu, Xiong Li, Xu Chen. LeoTune: Task Offloading and Adaptive Migration for Multi-Task Federated Fine-Tuning in LEO Satellite-Terrestrial Integrated Networks. IEEE Transactions on Mobile Computing, 26(1), 2096–2112, 2027（2026 年在线发表）. https://doi.org/10.1109/TMC.2026.3746625",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/TMC.2026.3746625"
+      }
+    ]
+  },
+  {
+    "id": "1231-hfedlora",
+    "articleNo": "1231",
+    "articleDate": "2026-12-31",
+    "order": 104,
+    "title": "同样微调 Qwen 6 步，手机该传 1 次，还是传 3 次？",
+    "type": "论文精读",
+    "level": "进阶",
+    "venue": "JSTSP",
+    "venueGroup": "JSTSP",
+    "paperYear": "2026",
+    "paperName": "DRL-Based Dynamic Optimization for Hierarchical Federated LoRA Fine-Tuning of Foundation Models over Wireless Edge Networks",
+    "authors": "Zekai Zhang, Jiayu Zhang, Chaolong Niu, Xiangwang Hou, Haonan Si, Xiao-Ping Zhang",
+    "cover": "assets/cover-1231-hfedlora.png",
+    "topics": [
+      "fine-tuning",
+      "lora",
+      "resource",
+      "reinforcement"
+    ],
+    "topicLabels": [
+      "联邦微调",
+      "LoRA",
+      "资源优化",
+      "强化学习"
+    ],
+    "keywords": [
+      "HFedLoRA",
+      "分层联邦学习",
+      "Qwen2.5",
+      "上行量化",
+      "同步间隔",
+      "Double-DQN"
+    ],
+    "summary": "同样做 6 步本地训练，每两步上传一次，还是最后只传一次？除了流量，还要看哪个方案能更早达到目标困惑度。",
+    "problem": "手机切换边缘服务器会改变其他设备分到的带宽。同步频率、发射功率和上传位宽又影响传输成功率，单看信号强度很难选好接入点。",
+    "method": "云端用 Double DQN 选择同步间隔，边缘侧为候选链路计算功率和位宽，协调器再按资源约束分配设备。策略先在模拟器预训练，再用实际微调反馈更新。",
+    "takeaway": "Qwen2.5-7B 实验中，首次达到验证集 PPL 10 时，图中累计用时约 0.9 分钟，客户端合计耗能约 4.1 焦耳。无线和端侧开销由系统模型估算。",
+    "citation": "Zekai Zhang, Jiayu Zhang, Chaolong Niu, Xiangwang Hou, Haonan Si, Xiao-Ping Zhang. DRL-Based Dynamic Optimization for Hierarchical Federated LoRA Fine-Tuning of Foundation Models over Wireless Edge Networks. IEEE Journal of Selected Topics in Signal Processing, 2026，已录用，作者版. https://doi.org/10.1109/JSTSP.2026.3754645",
+    "links": [
+      {
+        "label": "论文",
+        "url": "https://doi.org/10.1109/JSTSP.2026.3754645"
+      }
+    ]
   }
 ];
 
@@ -4274,7 +4411,8 @@ const routes = [
       "1201-cot-lm",
       "1219-fkl",
       "1223-fedwave",
-      "1225-paac"
+      "1225-paac",
+      "1229-wirelesslora"
     ]
   },
   {
@@ -4344,7 +4482,9 @@ const routes = [
       "1223-fedwave",
       "1224-psoft",
       "1226-flr-ss",
-      "1228-fedquad"
+      "1228-fedquad",
+      "1229-wirelesslora",
+      "1231-hfedlora"
     ]
   },
   {
@@ -4448,7 +4588,10 @@ const routes = [
       "1218-she-lora",
       "1219-fkl",
       "1226-flr-ss",
-      "1228-fedquad"
+      "1228-fedquad",
+      "1229-wirelesslora",
+      "1230-leotune",
+      "1231-hfedlora"
     ]
   }
 ];

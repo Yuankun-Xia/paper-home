@@ -1,0 +1,46 @@
+{
+  "id": "1230-leotune",
+  "articleNo": "1230",
+  "articleDate": "2026-12-30",
+  "order": 103,
+  "title": "卫星快飞出覆盖区了，没训完的 TinyLlama 交给谁？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "TMC",
+  "venueGroup": "TMC",
+  "paperYear": "2027",
+  "paperName": "LeoTune: Task Offloading and Adaptive Migration for Multi-Task Federated Fine-Tuning in LEO Satellite-Terrestrial Integrated Networks",
+  "authors": "Yali Lv, Jingpu Duan, Xiaoxi Zhang, Jian Ma, Ke Luo, Tao Zhang, Jiahui Zhou, Shuai Yu, Xiong Li, Xu Chen",
+  "cover": "assets/cover-1230-leotune.png",
+  "topics": [
+    "fine-tuning",
+    "multi-task",
+    "resource",
+    "reinforcement"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "多任务学习",
+    "任务迁移",
+    "强化学习"
+  ],
+  "keywords": [
+    "LeoTune",
+    "低轨卫星",
+    "星地融合",
+    "TinyLlama",
+    "MAPPO",
+    "任务卸载"
+  ],
+  "summary": "卫星还有 30 秒飞出覆盖区，手头的微调只差 20 秒。要留多少时间给下一颗卫星接手？",
+  "problem": "多个用户争用同一颗卫星时，任务可能要中途迁移。交接既要传适配器，也要传可卸载的数据，链路最快的卫星未必有足够资源把任务算完。",
+  "method": "用户先用置信上界选择卸载卫星，敏感样本留在本地。需要迁移时，用户簇筛掉链路、覆盖或资源不满足要求的候选卫星，再用 MAPPO 协调下一跳。",
+  "takeaway": "表 IV 中，LeoTune-Offload 相对 LQ-First 把用户满意率从 55% 提到 65%，卸载算法运行时间也从 1.1 秒增至 488.36 秒。这项耗时衡量求解过程，并非单次星间交接。",
+  "citation": "Yali Lv, Jingpu Duan, Xiaoxi Zhang, Jian Ma, Ke Luo, Tao Zhang, Jiahui Zhou, Shuai Yu, Xiong Li, Xu Chen. LeoTune: Task Offloading and Adaptive Migration for Multi-Task Federated Fine-Tuning in LEO Satellite-Terrestrial Integrated Networks. IEEE Transactions on Mobile Computing, 26(1), 2096–2112, 2027（2026 年在线发表）. https://doi.org/10.1109/TMC.2026.3746625",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3746625"
+    }
+  ]
+}

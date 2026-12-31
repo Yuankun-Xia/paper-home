@@ -1,0 +1,45 @@
+{
+  "id": "1229-wirelesslora",
+  "articleNo": "1229",
+  "articleDate": "2026-12-29",
+  "order": 102,
+  "title": "联邦微调少连几个邻居，参数冲突降了，准确率怎么也掉了 12 个点？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "TMC",
+  "venueGroup": "TMC",
+  "paperYear": "2027",
+  "paperName": "S. Quek, Changchuan Yin. Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA",
+  "authors": "Nuocheng Yang, Sihua Wang, Ouwen Huan, Tony Q",
+  "cover": "assets/cover-1229-wirelesslora.png",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "multi-task",
+    "collaboration"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "LoRA",
+    "多任务学习",
+    "去中心化协作"
+  ],
+  "keywords": [
+    "WirelessLoRA",
+    "稀疏正交LoRA",
+    "参数碰撞",
+    "隐式混合专家",
+    "无线组网"
+  ],
+  "summary": "设备少连几个邻居，参数碰撞率从 0.173 降到 0.048，平均准确率却降了 12 个百分点。少掉的连接带走了什么？",
+  "problem": "不同任务修改相同参数时会相互干扰。按碰撞风险把设备分组能减少冲突，但每个小组能学到的任务也变少了。",
+  "method": "设备用稀疏掩码和正交设计减少重叠，再按碰撞阈值分组。跨组交换适配器后，推理时根据输入与任务参考向量的匹配程度，选择响应靠前的分量。",
+  "takeaway": "消融实验中，分组后平均准确率从 65.6% 降至 53.6%。加入隐式混合专家后，碰撞率保持在 0.048，平均准确率回升至 74.0%。",
+  "citation": "Nuocheng Yang, Sihua Wang, Ouwen Huan, Tony Q. S. Quek, Changchuan Yin. Wireless Federated Multi-Task LLM Fine-Tuning via Sparse-and-Orthogonal LoRA. IEEE Transactions on Mobile Computing, 26(1), 650–664, 2027（2026 年在线发表）. https://doi.org/10.1109/TMC.2026.3740159",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/TMC.2026.3740159"
+    }
+  ]
+}

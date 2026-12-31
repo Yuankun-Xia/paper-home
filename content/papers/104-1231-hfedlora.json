@@ -1,0 +1,46 @@
+{
+  "id": "1231-hfedlora",
+  "articleNo": "1231",
+  "articleDate": "2026-12-31",
+  "order": 104,
+  "title": "同样微调 Qwen 6 步，手机该传 1 次，还是传 3 次？",
+  "type": "论文精读",
+  "level": "进阶",
+  "venue": "JSTSP",
+  "venueGroup": "JSTSP",
+  "paperYear": "2026",
+  "paperName": "DRL-Based Dynamic Optimization for Hierarchical Federated LoRA Fine-Tuning of Foundation Models over Wireless Edge Networks",
+  "authors": "Zekai Zhang, Jiayu Zhang, Chaolong Niu, Xiangwang Hou, Haonan Si, Xiao-Ping Zhang",
+  "cover": "assets/cover-1231-hfedlora.png",
+  "topics": [
+    "fine-tuning",
+    "lora",
+    "resource",
+    "reinforcement"
+  ],
+  "topicLabels": [
+    "联邦微调",
+    "LoRA",
+    "资源优化",
+    "强化学习"
+  ],
+  "keywords": [
+    "HFedLoRA",
+    "分层联邦学习",
+    "Qwen2.5",
+    "上行量化",
+    "同步间隔",
+    "Double-DQN"
+  ],
+  "summary": "同样做 6 步本地训练，每两步上传一次，还是最后只传一次？除了流量，还要看哪个方案能更早达到目标困惑度。",
+  "problem": "手机切换边缘服务器会改变其他设备分到的带宽。同步频率、发射功率和上传位宽又影响传输成功率，单看信号强度很难选好接入点。",
+  "method": "云端用 Double DQN 选择同步间隔，边缘侧为候选链路计算功率和位宽，协调器再按资源约束分配设备。策略先在模拟器预训练，再用实际微调反馈更新。",
+  "takeaway": "Qwen2.5-7B 实验中，首次达到验证集 PPL 10 时，图中累计用时约 0.9 分钟，客户端合计耗能约 4.1 焦耳。无线和端侧开销由系统模型估算。",
+  "citation": "Zekai Zhang, Jiayu Zhang, Chaolong Niu, Xiangwang Hou, Haonan Si, Xiao-Ping Zhang. DRL-Based Dynamic Optimization for Hierarchical Federated LoRA Fine-Tuning of Foundation Models over Wireless Edge Networks. IEEE Journal of Selected Topics in Signal Processing, 2026，已录用，作者版. https://doi.org/10.1109/JSTSP.2026.3754645",
+  "links": [
+    {
+      "label": "论文",
+      "url": "https://doi.org/10.1109/JSTSP.2026.3754645"
+    }
+  ]
+}
